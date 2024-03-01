@@ -15,6 +15,16 @@ Marketing e Educação: Custos para promover o aplicativo e educar a população
 Manutenção e Operação:
 Custos contínuos para a manutenção do aplicativo, gestão da logística de coleta e processamento dos resíduos.
 
+Benefícios Econômicos e Ambientais Esperados
+
+Econômicos:
+Redução de custos a longo prazo associados à disposição inadequada de resíduos.
+Criação de empregos relacionados à coleta, separação e processamento de resíduos.
+
+Ambientais:
+Melhoria na eficiência da coleta e separação de resíduos, resultando em taxas mais altas de reciclagem.
+Redução na contaminação do solo e da água, contribuindo para a saúde pública e a preservação do meio ambiente.
+
 **Fontes de Receita Potenciais**
 
 Taxas de Serviço: Cobrança por coletas programadas, especialmente para tipos específicos de resíduos que requerem tratamento especial.
@@ -32,15 +42,7 @@ Fontes:
 
 ## **Aceitabilidade - Mercado**
 
-Benefícios Econômicos e Ambientais Esperados
-
-Econômicos:
-Redução de custos a longo prazo associados à disposição inadequada de resíduos.
-Criação de empregos relacionados à coleta, separação e processamento de resíduos.
-
-Ambientais:
-Melhoria na eficiência da coleta e separação de resíduos, resultando em taxas mais altas de reciclagem.
-Redução na contaminação do solo e da água, contribuindo para a saúde pública e a preservação do meio ambiente.
+é bem aceito no mercado de acordo com tal site pq tamo precisando
 
 ## **Vulnerabilidade - Riscos**
 
