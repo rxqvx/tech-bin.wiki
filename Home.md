@@ -36,7 +36,7 @@ Orientação a Serviços (SOA - Service-Oriented Architecture):
 Esta técnica consiste em projetar o sistema como um conjunto de serviços interconectados e independentes. Cada serviço realiza uma função específica e pode ser reutilizado em diferentes contextos. Por exemplo, um serviço para cálculo de rotas de coleta pode ser reutilizado em diferentes módulos do sistema.
 
 Níveis de Reuso no Projeto:
--Reuso de Aplicações (ou Sistemas):
+- Reuso de Aplicações (ou Sistemas):
 
 Neste nível, podemos considerar a reutilização de soluções de gestão de resíduos completas que já estão disponíveis no mercado, como mencionado anteriormente. Isso envolveria a adaptação dessas soluções para atender às necessidades específicas do seu projeto.
 Reuso de Componentes (Subsistemas):
@@ -67,16 +67,16 @@ O reuso de componentes e sistemas pode promover a padronização e consistência
 
 *Possíveis Problemas com o Reuso:*
 
--Compatibilidade e Integração:
+- Compatibilidade e Integração:
 Integrar componentes e sistemas reutilizados pode ser desafiador, especialmente se eles não foram projetados para interoperabilidade. Problemas de compatibilidade podem surgir e exigir esforços adicionais de integração.
 
--Dependência de Terceiros:
+- Dependência de Terceiros:
 Ao reutilizar componentes de terceiros, você pode se tornar dependente de suas atualizações e suporte. Mudanças ou descontinuação desses componentes podem afetar seu projeto.
 
 - Complexidade Adicional:
 A introdução de componentes reutilizados pode aumentar a complexidade do seu sistema, especialmente se não forem bem documentados ou se não houver uma compreensão clara de como eles funcionam.
 
--Risco de Qualidade:
+- Risco de Qualidade:
 Componentes e sistemas reutilizados podem conter falhas ou problemas de segurança que não foram identificados anteriormente. Isso pode representar um risco para a qualidade e segurança do seu próprio projeto.
 
 - Limitações Funcionais:
