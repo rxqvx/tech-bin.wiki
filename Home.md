@@ -9,18 +9,19 @@ Um exemplo de uso da aplicação, ocorre quando o usuário, com necessidade de d
 
 **Análise de reuso**
 
+- Waste Management Software:
 Exemplos: Soluções como Waste Management da Oracle, WasteWorks da AMCS, ou Rehrig Pacific Waste Management Software.
 Esses softwares oferecem funcionalidades abrangentes para gestão de resíduos, incluindo coleta, rastreamento, relatórios e análise de dados.
-Recycling Management Software:
 
+- Recycling Management Software:
 Exemplos: RecycleProX da ScrapRight, RecyPro da AMCS, ou RecycleSolutions da Soft-Pak.
 Estes softwares se concentram especificamente na gestão de processos de reciclagem, oferecendo ferramentas para monitoramento de materiais recicláveis, rastreamento de fluxo de trabalho e relatórios de desempenho.
-Environmental Compliance Software:
 
+- Environmental Compliance Software:
 Exemplos: Enablon Environmental Management, VelocityEHS Environmental Management, ou Enviance Environmental Management.
 Esses softwares ajudam na conformidade com regulamentações ambientais, gerenciando licenças, relatórios de emissões, e garantindo que as operações estejam em conformidade com padrões ambientais.
-Mobile Waste Management Apps:
 
+- Mobile Waste Management Apps:
 Exemplos: CleanRiver Mobile Waste, Rubicon Waste Management, ou Enevo One Collect.
 Aplicativos móveis focados em facilitar o gerenciamento de resíduos, permitindo que os usuários solicitem coleta, rastreiem o progresso da coleta, recebam notificações e relatórios, e até mesmo enviem fotos de locais de descarte.
 Esses produtos de software fornecem uma variedade de funcionalidades que podem ser relevantes para o seu projeto de gestão de resíduos. Ao estudar essas soluções, você pode identificar boas práticas, padrões de design, e funcionalidades essenciais que podem ser adaptadas e reutilizadas em sua própria aplicação. Isso pode acelerar o desenvolvimento, reduzir custos e garantir que sua solução atenda às necessidades e expectativas dos usuários finais.
@@ -28,22 +29,20 @@ Esses produtos de software fornecem uma variedade de funcionalidades que podem s
 No contexto do  projeto de gestão de resíduos, podemos identificar algumas técnicas de reuso e diferentes níveis de aplicação dessas técnicas:
 
 Técnicas de Reuso:
-Desenvolvimento Baseado em Componentes:
-
+- Desenvolvimento Baseado em Componentes:
 Esta técnica envolve a identificação e o desenvolvimento de componentes modulares que podem ser reutilizados em diferentes partes do sistema. Por exemplo, componentes para gerenciamento de clientes, rastreamento de resíduos, cálculo de rotas de coleta, entre outros.
-Orientação a Serviços (SOA - Service-Oriented Architecture):
 
+- Orientação a Serviços (SOA - Service-Oriented Architecture):
 Esta técnica consiste em projetar o sistema como um conjunto de serviços interconectados e independentes. Cada serviço realiza uma função específica e pode ser reutilizado em diferentes contextos. Por exemplo, um serviço para cálculo de rotas de coleta pode ser reutilizado em diferentes módulos do sistema.
 
-Níveis de Reuso no Projeto:
+**Níveis de Reuso no Projeto:**
 - Reuso de Aplicações (ou Sistemas):
-
 Neste nível, podemos considerar a reutilização de soluções de gestão de resíduos completas que já estão disponíveis no mercado, como mencionado anteriormente. Isso envolveria a adaptação dessas soluções para atender às necessidades específicas do seu projeto.
-Reuso de Componentes (Subsistemas):
 
+- Reuso de Componentes (Subsistemas):
 No nível de componentes, nós podemos identificar e reutilizar partes específicas de sistemas existentes que são relevantes para a gestão de resíduos. Isso pode incluir componentes para registro de usuários, gestão de estoque de resíduos, cálculo de rotas, entre outros.
-Reuso de Objetos e Funções:
 
+- Reuso de Objetos e Funções:
 No nível mais granular, nos podemos reutilizar objetos e funções específicas de bibliotecas de software ou frameworks que são úteis para o desenvolvimento do seu projeto. Por exemplo, funções matemáticas para cálculos de volume de resíduos, ou funções de manipulação de dados para análise de relatórios.
 Ao aplicar essas técnicas de reuso em diferentes níveis do seu projeto, podemos aproveitar eficientemente soluções existentes, acelerar o desenvolvimento e garantir a qualidade e consistência do sistema resultante.
 
