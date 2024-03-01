@@ -42,9 +42,6 @@ Esta técnica envolve a identificação e o desenvolvimento de componentes modul
 Esta técnica consiste em projetar o sistema como um conjunto de serviços interconectados e independentes. Cada serviço realiza uma função específica e pode ser reutilizado em diferentes contextos. Por exemplo, um serviço para cálculo de rotas de coleta pode ser reutilizado em diferentes módulos do sistema.
 
 **Níveis de Reuso no Projeto:**
-- Reuso de Aplicações (ou Sistemas):
-Neste nível, podemos considerar a reutilização de soluções de gestão de resíduos completas que já estão disponíveis no mercado, como mencionado anteriormente. Isso envolveria a adaptação dessas soluções para atender às necessidades específicas do seu projeto.
-
 - Reuso de Componentes (Subsistemas):
 No nível de componentes, nós podemos identificar e reutilizar partes específicas de sistemas existentes que são relevantes para a gestão de resíduos. Isso pode incluir componentes para registro de usuários, gestão de estoque de resíduos, cálculo de rotas, entre outros.
 
