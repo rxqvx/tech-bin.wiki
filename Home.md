@@ -6,6 +6,11 @@ A TechBin é uma solução tecnológica voltada para gestão de resíduos para c
 Um exemplo de uso da aplicação, ocorre quando o usuário, com necessidade de descarte de lixos tóxicos, utiliza o aplicativo para auxiliá-lo no descarte, sendo esse, intermediário entre aquele e o coletor. O aplicativo possui o sistema de agendamento, por parte do usuário, e coleta, que será realizada pelo coletores de lixo.
 
 **Justificativa**
+No Brasil, a gestão de resíduos enfrenta desafios significativos que são agravados pela capacidade de reciclagem do país e pela falta de infraestrutura necessária para tornar esse processo mais eficiente. De acordo com informações da Associação Brasileira de Empresas de Limpeza Pública e Resíduos Especiais (Abrelpe), apenas 4% dos resíduos gerados no país são reciclados. Isso evidencia a falta de instalações adequadas para o descarte separado dos resíduos e de sistemas eficientes de coleta seletiva, além de apontar para a necessidade de políticas que incentivem a indústria a utilizar material reciclável.
+
+A TechBin é um tipo de uso excelente para enfrentar esses desafios. Uma das principais vantagens da tecnologia é a possibilidade de facilitar a coleta seletiva, que é fundamental para a reciclagem. Além disso, a tecnologia pode ajudar a resolver o problema da falta de padronização dos materiais recicláveis. Muitas vezes, a ausência de identificação adequada complica a separação correta dos materiais, dificultando sua reciclagem.
+
+No mais, o aplicativo ajuda na escalabilidade da solução do problema de atendimento de coleta seletiva, que como mostra a BBC, atendia apenas 17% da população brasileira. 
 
 **Análise de reuso**
 
