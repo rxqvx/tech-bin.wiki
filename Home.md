@@ -1,6 +1,7 @@
 TechBin Wiki
 
-A TechBin é uma solução tecnológica voltada para gestão de resíduos para coleta e reciclagem de diversos tipos de resíduos como por exemplo, lixo eletrônico, resíduos tóxicos, hospitalares, inflamáveis, e também eletrodomésticos, móveis, entulhos de construção, e produtos químicos perigosos. Um exemplo de uso da aplicação, é quando o usuário precisa descartar lixos tóxicos, então ele utiliza o aplicativo para atender o descarte dos lixos dele, o caminhão de descartes vai até a residência do usuário e leva para um local adequado para o descarte.
+A TechBin é uma solução tecnológica voltada para gestão de resíduos para coleta e reciclagem de diversos tipos de resíduos como por exemplo, lixo eletrônico, resíduos tóxicos, hospitalares, inflamáveis, e também eletrodomésticos, móveis, entulhos de construção, e produtos químicos perigosos. 
+Um exemplo de uso da aplicação, ocorre quando o usuário, com necessidade de descarte de lixos tóxicos, utiliza o aplicativo para auxiliá-lo no descarte, sendo esse, intermediário entre aquele e o coletor. O aplicativo possui o sistema de agendamento, por parte do usuário, e coleta, que será realizada pelo coletores de lixo.
 
 Integrantes:
 
