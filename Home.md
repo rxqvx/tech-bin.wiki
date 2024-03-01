@@ -7,7 +7,7 @@ Um exemplo de uso da aplicação, ocorre quando o usuário, com necessidade de d
 
 **Justificativa**
 
-No Brasil, a gestão de resíduos enfrenta desafios significativos que são agravados pela capacidade de reciclagem do país e pela falta de infraestrutura necessária para tornar esse processo mais eficiente. De acordo com informações da Associação Brasileira de Empresas de Limpeza Pública e Resíduos Especiais (Abrelpe), apenas 4% dos resíduos gerados no país são reciclados. Isso evidencia a falta de instalações adequadas para o descarte separado dos resíduos e de sistemas eficientes de coleta seletiva, além de apontar para a necessidade de políticas que incentivem a indústria a utilizar material reciclável.
+No Brasil, a gestão de resíduos enfrenta desafios significativos que são agravados pela capacidade de reciclagem do país e pela falta de infraestrutura necessária para tornar esse processo mais eficiente. De acordo com informações da Associação Brasileira de Empresas de Limpeza Pública e Resíduos Especiais (Abrelpe), na reportagem da Agência Brasil, apenas 4% dos resíduos gerados no país são reciclados. Isso evidencia a falta de instalações adequadas para o descarte separado dos resíduos e de sistemas eficientes de coleta seletiva, além de apontar para a necessidade de políticas que incentivem a indústria a utilizar material reciclável.
 
 A TechBin é um tipo de uso excelente para enfrentar esses desafios. Uma das principais vantagens da tecnologia é a possibilidade de facilitar a coleta seletiva, que é fundamental para a reciclagem. Além disso, a tecnologia pode ajudar a resolver o problema da falta de padronização dos materiais recicláveis. Muitas vezes, a ausência de identificação adequada complica a separação correta dos materiais, dificultando sua reciclagem.
 
@@ -92,12 +92,6 @@ Ao considerar esses benefícios e possíveis problemas, é importante avaliar cu
 Refêrencias:
 
 https://agenciabrasil.ebc.com.br/geral/noticia/2022-06/indice-de-reciclagem-no-brasil-e-de-4-diz-abrelpe
-
-https://www.poder360.com.br/brasil/reciclagem-no-brasil-atinge-apenas-21-de-tudo-que-e-coletado/
-
-https://www.verdadessustentaveis.com/5-desafios-reciclagem-por-que-tao-dificil-reaproveitar/
-
-https://agenciabrasil.ebc.com.br/radioagencia-nacional/geral/audio/2023-04/descarte-incorreto-70-das-pessoas-nao-separam-o-lixo
 
 https://www.bbc.com/portuguese/geral-50564869
 
