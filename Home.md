@@ -85,6 +85,7 @@ Componentes e sistemas reutilizados podem conter falhas ou problemas de seguran�
 Componentes reutilizados podem não atender totalmente às necessidades específicas do seu projeto, exigindo modificações ou adaptações que podem aumentar a complexidade e os custos.
 Ao considerar esses benefícios e possíveis problemas, é importante avaliar cuidadosamente quais componentes e sistemas são adequados para reuso em seu projeto e planejar estratégias de mitigação de riscos para lidar com quaisquer desafios que possam surgir.
 
+![](https://i.imgur.com/JGZbvxQ.png)
 
 Refêrencias:
 
