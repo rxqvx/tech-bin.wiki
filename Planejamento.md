@@ -1,8 +1,8 @@
-# Canva
+# Canvas
 
 https://miro.com/app/board/uXjVNlnmg-Y=/
 
-![Modelo Canvas](https://imgur.com/a/qBwtsjz)
+![Modelo Canvas](https://i.imgur.com/1Odedx9.jpeg)
 
 ## *Viabilidade do projeto - financeiro*
 
