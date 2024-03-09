@@ -1,11 +1,11 @@
-# **TechBin Wiki**
+# **TechBin**
 
-**Definição**
+## **Definição**
 
 A TechBin é uma solução tecnológica voltada para gestão de resíduos para coleta e reciclagem de diversos tipos de resíduos como por exemplo, lixo eletrônico, resíduos tóxicos, hospitalares, inflamáveis, e também eletrodomésticos, móveis, entulhos de construção, e produtos químicos perigosos. 
 Um exemplo de uso da aplicação, ocorre quando o usuário, com necessidade de descarte de lixos tóxicos, utiliza o aplicativo para auxiliá-lo no descarte, sendo esse, intermediário entre aquele e o coletor. O aplicativo possui o sistema de agendamento, por parte do usuário, e coleta, que será realizada pelo coletores de lixo.
 
-**Justificativa**
+## **Justificativa**
 
 No Brasil, a gestão de resíduos enfrenta desafios significativos que são agravados pela capacidade de reciclagem do país e pela falta de infraestrutura necessária para tornar esse processo mais eficiente. De acordo com informações da Associação Brasileira de Empresas de Limpeza Pública e Resíduos Especiais (Abrelpe), na reportagem da Agência Brasil, apenas 4% dos resíduos gerados no país são reciclados. Isso evidencia a falta de instalações adequadas para o descarte separado dos resíduos e de sistemas eficientes de coleta seletiva, além de apontar para a necessidade de políticas que incentivem a indústria a utilizar material reciclável.
 
@@ -13,7 +13,7 @@ A TechBin é um tipo de uso excelente para enfrentar esses desafios. Uma das pri
 
 No mais, o aplicativo ajuda na escalabilidade da solução do problema de atendimento de coleta seletiva, que como mostra a BBC, atendia apenas 17% da população brasileira. 
 
-**Análise de reuso**
+## **Análise de reuso**
 
 - Waste Management Software:
 Exemplos: Soluções como Waste Management da Oracle, WasteWorks da AMCS, ou Rehrig Pacific Waste Management Software.
@@ -51,7 +51,7 @@ Ao aplicar essas técnicas de reuso em diferentes níveis do seu projeto, podemo
 
 Ao utilizar técnicas de reuso em diferentes níveis do projeto de gestão de resíduos, é importante considerar os benefícios e possíveis problemas associados a essas práticas:
 
-*Benefícios do Reuso:*
+## *Benefícios do Reuso:*
 - Desenvolvimento Mais Rápido:
  A reutilização de componentes e sistemas existentes pode acelerar significativamente o desenvolvimento do seu projeto, pois você não precisa começar do zero.
 
@@ -85,10 +85,10 @@ Componentes e sistemas reutilizados podem conter falhas ou problemas de seguran�
 Componentes reutilizados podem não atender totalmente às necessidades específicas do seu projeto, exigindo modificações ou adaptações que podem aumentar a complexidade e os custos.
 Ao considerar esses benefícios e possíveis problemas, é importante avaliar cuidadosamente quais componentes e sistemas são adequados para reuso em seu projeto e planejar estratégias de mitigação de riscos para lidar com quaisquer desafios que possam surgir.
 
-**As Is - BPMN**
+## **As Is - BPMN**
 ![](https://i.imgur.com/JGZbvxQ.png)
 
-Refêrencias:
+## Refêrencias:
 
 https://agenciabrasil.ebc.com.br/geral/noticia/2022-06/indice-de-reciclagem-no-brasil-e-de-4-diz-abrelpe
 
@@ -96,7 +96,7 @@ https://www.bbc.com/portuguese/geral-50564869
 
 
 
-Integrantes:
+## Integrantes:
 
 - Henrique Kenji Konishi (22121030-5)
 - Erico Medeiros Correia da Silva (22221051-0)
