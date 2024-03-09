@@ -1,5 +1,10 @@
 # Canva
+
+
 https://miro.com/app/board/uXjVNlnmg-Y=/
+
+
+[]!https://imgur.com/a/qBwtsjz
 
 ## *Viabilidade do projeto - financeiro*
 
