@@ -105,7 +105,6 @@ As Is é a visão dos processos atuais de uma organização, que mostra como uma
 ## **Modelo de processo TO BE**
 O TO BE representa o processo futuro, ou seja, aprimora o processo, aquele que a empresa deseja seguir. 
 ![TO BE](https://i.imgur.com/1uGBIUZ.png)
-[Abrir em nova guia](https://i.imgur.com/1uGBIUZ.png)
 
 ## Refêrencias:
 
