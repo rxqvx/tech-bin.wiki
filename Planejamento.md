@@ -2,7 +2,7 @@
 
 https://miro.com/app/board/uXjVNlnmg-Y=/
 
-![Modelo Canvas](https://i.imgur.com/1Odedx9.jpeg)
+![Modelo Canvas](https://i.imgur.com/lXuUq8I.png)
 
 ## *Viabilidade do projeto - financeiro*
 
