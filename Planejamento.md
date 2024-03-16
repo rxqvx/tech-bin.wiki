@@ -4,7 +4,7 @@ https://miro.com/app/board/uXjVNlnmg-Y=/
 
 ![Modelo Canvas](https://i.imgur.com/lXuUq8I.png)
 
-## *Viabilidade do projeto - financeiro*
+# *Viabilidade do projeto - financeiro*
 
 Contexto Atual de Gestão de Resíduos no Brasil
 O Brasil enfrenta desafios significativos na gestão de resíduos, com problemas que vão desde a coleta inadequada até a disposição final incorreta. No entanto, há um crescente reconhecimento da importância da sustentabilidade e da gestão eficiente de resíduos, tanto por parte do governo quanto da população. Iniciativas que promovem a reciclagem, a economia circular e a redução de resíduos têm recebido mais atenção e apoio.
@@ -49,7 +49,7 @@ Fontes:
 
 é bem aceito no mercado de acordo com tal site pq tamo precisando
 
-## **Vulnerabilidade - Riscos**
+# **Vulnerabilidade - Riscos**
 
 **Riscos Associados às Pessoas**
 **Equipe:**
