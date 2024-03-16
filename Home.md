@@ -96,13 +96,13 @@ Ao considerar esses benefícios e possíveis problemas, é importante avaliar cu
 As Is é a visão dos processos atuais de uma organização, que mostra como uma empresa realiza suas atividades em um determinado momento. Neste modelo de processo abaixo, está representando como funciona hoje em dia (15/03/2024) uma coleta de lixo.
 ![](https://i.imgur.com/JGZbvxQ.png)
 
-## ** Melhorias do nosso projeto em relação ao processo de negócio As Is **
+## **Melhorias do nosso projeto em relação ao processo de negócio As Is**
 - Praticidade no descarte de resíduos não comuns;
 - Incentiva o a separação e descarte apropriado de resíduos;
 - Agendar o descarte em data específica;
 - Permite descarte, com destino adequado, de qualquer tipo, quantidade ou tamanho de resíduos.
 
-## ** Modelo de processo TO BE **
+## **Modelo de processo TO BE**
 O TO BE representa o processo futuro, ou seja, aprimora o processo, aquele que a empresa deseja seguir. 
 ![TO BE](https://i.imgur.com/1uGBIUZ.png)
 
