@@ -45,7 +45,7 @@ Fontes:
 
 - https://www.abdib.org.br/2023/07/06/gestao-de-residuos-pode-ter-investimentos-de-r-21-8-bi/
 
-## **Aceitabilidade - Mercado**
+# **Aceitabilidade - Mercado**
 
 é bem aceito no mercado de acordo com tal site pq tamo precisando
 
