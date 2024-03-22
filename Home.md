@@ -109,8 +109,12 @@ O TO BE representa o processo futuro, ou seja, aprimora o processo, aquele que a
 ## **Descrição das tarefas do TO BE**
 [tasks of to be description](https://github.com/rxqvx/tech-bin/blob/main/desc.pdf)
 
-## **Diagrama casos de uso e as especificações**
+## **Diagrama casos de uso**
 ![Diagrama de caso de uso](https://github.com/rxqvx/tech-bin/blob/main/diagrama%20de%20caso%20de%20uso.drawio.png)
+
+## **Especificações dos casos de uso**
+[Especificações dos casos de uso](https://github.com/rxqvx/tech-bin/blob/main/Identifica%C3%A7%C3%A3o%20casos%20de%20uso.pdf)
+
 
 ## **Requistos não funcionais**
 **Segurança:** Garantir que os dados dos usuários, como informações de pagamento e endereço, sejam protegidos por medidas de segurança adequadas.
