@@ -110,7 +110,7 @@ O TO BE representa o processo futuro, ou seja, aprimora o processo, aquele que a
 [tasks of to be description](https://github.com/rxqvx/tech-bin/blob/main/desc.pdf)
 
 ## **Diagrama casos de uso**
-[Diagrama de caso de uso](https://github.com/rxqvx/tech-bin/blob/main/diagrama%20de%20caso%20de%20uso.drawio.png)
+![Diagrama de caso de uso](https://github.com/rxqvx/tech-bin/blob/main/diagrama%20de%20caso%20de%20uso.drawio.png)
 
 ## Refêrencias:
 
