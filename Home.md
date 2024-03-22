@@ -129,8 +129,6 @@ O TO BE representa o processo futuro, ou seja, aprimora o processo, aquele que a
 
 **Usabilidade:** O aplicativo deve ser intuitivo e fácil de usar, mesmo para usuários iniciantes.
 
-**Confiabilidade:** Garantir que o sistema seja confiável, minimizando falhas e interrupções no serviço.
-
 **Manutenibilidade:** O código do aplicativo deve ser bem estruturado e documentado para facilitar futuras atualizações e manutenções.
 
 **Conformidade com Regulamentações:** O aplicativo deve estar em conformidade com as regulamentações de privacidade de dados e outras leis relevantes.
