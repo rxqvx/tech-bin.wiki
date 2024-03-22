@@ -106,6 +106,9 @@ As Is é a visão dos processos atuais de uma organização, que mostra como uma
 O TO BE representa o processo futuro, ou seja, aprimora o processo, aquele que a empresa deseja seguir. 
 ![TO BE](https://i.imgur.com/1uGBIUZ.png)
 
+## **Descrição das tarefas do TO BE**
+[tasks of to be description](https://github.com/rxqvx/tech-bin/blob/main/desc.pdf)
+
 ## Refêrencias:
 
 https://agenciabrasil.ebc.com.br/geral/noticia/2022-06/indice-de-reciclagem-no-brasil-e-de-4-diz-abrelpe
