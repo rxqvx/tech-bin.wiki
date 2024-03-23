@@ -14,12 +14,13 @@ O TO BE representa o processo futuro, ou seja, aprimora o processo, aquele que a
 
 ## **Descrição das tarefas do TO BE**
 ![TO BE](https://github.com/rxqvx/tech-bin/blob/main/Descri%C3%A7%C3%A3o%20das%20tarefas%20do%20TO%20BE%20Banner.png)
-[tasks of to be description](https://github.com/rxqvx/tech-bin/blob/main/Descri%C3%A7%C3%A3o%20das%20tarefas%20do%20TO%20BE.pdf)
+[Descrição das tarefas do TO BE](https://github.com/rxqvx/tech-bin/blob/main/Descri%C3%A7%C3%A3o%20das%20tarefas%20do%20TO%20BE.pdf)
 
 ## **Diagrama casos de uso**
 ![Diagrama de caso de uso](https://github.com/rxqvx/tech-bin/blob/main/diagrama%20de%20caso%20de%20uso.drawio.png)
 
 ## **Especificações dos casos de uso**
+![Diagrama de caso de uso](https://github.com/rxqvx/tech-bin/blob/main/use%20cases%20description.png)
 [Especificações dos casos de uso](https://github.com/rxqvx/tech-bin/blob/main/Identifica%C3%A7%C3%A3o%20casos%20de%20uso.pdf)
 
 
