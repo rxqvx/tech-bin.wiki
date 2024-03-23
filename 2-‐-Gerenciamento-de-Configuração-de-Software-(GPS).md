@@ -12,8 +12,8 @@
 
 ## **Processo de controle de alteraçoes**
 Controle de alterações refere-se ao processo de gerenciamento e acompanhamento das mudanças feitas em documentos, códigos de software, ou qualquer outro tipo de conteúdo. Na imagem abaixo verificamos nosso processo de alterações dos nossos documentos, imagens , modelos, diagramas etc.
-![1 change control process](https://github.com/rxqvx/tech-bin/blob/main/assets/1_change_control_process.png)
 ![2 change control process](https://github.com/rxqvx/tech-bin/blob/main/assets/2_change_control_process.png)
+![1 change control process](https://github.com/rxqvx/tech-bin/blob/main/assets/1_change_control_process.png)
 [Alterações](https://github.com/rxqvx/tech-bin/commits/main/)
 
 ##  Processo de versionamento
