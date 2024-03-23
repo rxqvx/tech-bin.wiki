@@ -13,6 +13,7 @@ O TO BE representa o processo futuro, ou seja, aprimora o processo, aquele que a
 ![TO BE](https://i.imgur.com/1uGBIUZ.png)
 
 ## **Descrição das tarefas do TO BE**
+Aqui descrevemos cada uma das tarefas do modelo de processo To Be, identificando: nome da tarefa, dados de entrada, sequência de atividades, dados de saída.
 ![TO BE](https://github.com/rxqvx/tech-bin/blob/main/Descri%C3%A7%C3%A3o%20das%20tarefas%20do%20TO%20BE%20Banner.png)
 [Descrição das tarefas do TO BE](https://github.com/rxqvx/tech-bin/blob/main/Descri%C3%A7%C3%A3o%20das%20tarefas%20do%20TO%20BE.pdf)
 
