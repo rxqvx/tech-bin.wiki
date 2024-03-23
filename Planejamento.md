@@ -863,4 +863,10 @@ Código | O código é   necessário para a contrução do aplicativo | As alter
 
 </html>
 
+## ** Requisitos do Usuário no Modelo de Histórias**
 
+## ** Critérios de Aceite das Histórias**
+
+## ** Backlog do produto**
+
+![](blob:https://imgur.com/9b63f666-4578-44b6-ac27-0b1e5e1f103b)
