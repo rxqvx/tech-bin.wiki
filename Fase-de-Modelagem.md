@@ -13,7 +13,7 @@ O TO BE representa o processo futuro, ou seja, aprimora o processo, aquele que a
 ![TO BE](https://i.imgur.com/1uGBIUZ.png)
 
 ## **Descrição das tarefas do TO BE**
-![TO BE](https://i.imgur.com/1uGBIUZ.png)
+![TO BE](https://github.com/rxqvx/tech-bin/blob/main/Descri%C3%A7%C3%A3o%20das%20tarefas%20do%20TO%20BE%20Banner.jpg)
 [tasks of to be description](https://github.com/rxqvx/tech-bin/blob/main/Descri%C3%A7%C3%A3o%20das%20tarefas%20do%20TO%20BE.pdf)
 
 ## **Diagrama casos de uso**
