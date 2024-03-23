@@ -18,7 +18,7 @@ Aqui descrevemos cada uma das tarefas do modelo de processo To Be, identificando
 [Descrição das tarefas do TO BE](https://github.com/rxqvx/tech-bin/blob/main/Descri%C3%A7%C3%A3o%20das%20tarefas%20do%20TO%20BE.pdf)
 
 ## **Diagrama casos de uso**
-![Diagrama de caso de uso](https://github.com/rxqvx/tech-bin/blob/main/use%20cases/diagrama%20de%20caso%20de%20uso.drawio.png)
+![Diagrama de caso de uso](https://github.com/rxqvx/tech-bin/blob/main/use%20cases/use%20case%20diagram.png)
 
 ## **Especificações dos casos de uso**
 ![identifição de casos de uso](https://github.com/rxqvx/tech-bin/blob/main/use%20cases/use%20cases%20description.png)
