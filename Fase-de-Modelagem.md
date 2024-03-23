@@ -1,6 +1,6 @@
 ## **As Is - BPMN**
 As Is é a visão dos processos atuais de uma organização, que mostra como uma empresa realiza suas atividades em um determinado momento. Neste modelo de processo abaixo, está representando como funciona hoje em dia (15/03/2024) uma coleta de lixo.
-![](https://i.imgur.com/JGZbvxQ.png)
+![](https://github.com/rxqvx/tech-bin/blob/main/as%20is/as%20is.png)
 
 ## **Melhorias do nosso projeto em relação ao processo de negócio As Is**
 - Praticidade no descarte de resíduos não comuns;
@@ -10,18 +10,18 @@ As Is é a visão dos processos atuais de uma organização, que mostra como uma
 
 ## **Modelo de processo TO BE**
 O TO BE representa o processo futuro, ou seja, aprimora o processo, aquele que a empresa deseja seguir. 
-![TO BE](https://i.imgur.com/1uGBIUZ.png)
+![TO BE](https://github.com/rxqvx/tech-bin/blob/main/to%20be/to%20be%20process%20model.png)
 
 ## **Descrição das tarefas do TO BE**
 Aqui descrevemos cada uma das tarefas do modelo de processo To Be, identificando: nome da tarefa, dados de entrada, sequência de atividades, dados de saída.
-![TO BE](https://github.com/rxqvx/tech-bin/blob/main/Descri%C3%A7%C3%A3o%20das%20tarefas%20do%20TO%20BE%20Banner.png)
+![TO BE description](https://github.com/rxqvx/tech-bin/blob/main/to%20be/Descri%C3%A7%C3%A3o%20das%20tarefas%20do%20TO%20BE%20Banner.png)
 [Descrição das tarefas do TO BE](https://github.com/rxqvx/tech-bin/blob/main/Descri%C3%A7%C3%A3o%20das%20tarefas%20do%20TO%20BE.pdf)
 
 ## **Diagrama casos de uso**
-![Diagrama de caso de uso](https://github.com/rxqvx/tech-bin/blob/main/diagrama%20de%20caso%20de%20uso.drawio.png)
+![Diagrama de caso de uso](https://github.com/rxqvx/tech-bin/blob/main/use%20cases/diagrama%20de%20caso%20de%20uso.drawio.png)
 
 ## **Especificações dos casos de uso**
-![Diagrama de caso de uso](https://github.com/rxqvx/tech-bin/blob/main/use%20cases%20description.png)
+![Diagrama de caso de uso](https://github.com/rxqvx/tech-bin/blob/main/use%20cases/Identifica%C3%A7%C3%A3o%20casos%20de%20uso.pdf)
 [Especificações dos casos de uso](https://github.com/rxqvx/tech-bin/blob/main/Identifica%C3%A7%C3%A3o%20casos%20de%20uso.pdf)
 
 
