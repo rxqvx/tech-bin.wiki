@@ -1,4 +1,9 @@
-esta tela mudou para o seguinte link: [Entrega 3.1 - Plano de Projeto - Escopo](https://github.com/rxqvx/tech-bin/wiki/3.1-%E2%80%90-Plano-de-Projeto-%E2%80%90-Escopo-(GPS))
+Link dos wikis: 
+**CC7540 - GESTÃO DE PROJETOS DE SOFTWARE**
+- [Entrega 1 - Fase de Iniciação de Projeto](https://github.com/rxqvx/tech-bin/wiki/1-%E2%80%90-Fase-de-Inicia%C3%A7%C3%A3o-de-Projeto-(GPS))
+- [Entrega 2 - Gerenciamento de Configuração de Software](https://github.com/rxqvx/tech-bin/wiki/2-%E2%80%90-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software-(GPS))
+- [Entrega 3.1 - Plano de Projeto - Escopo](https://github.com/rxqvx/tech-bin/wiki/3.1-%E2%80%90-Plano-de-Projeto-%E2%80%90-Escopo-(GPS))
 
-
-[Entrega 2 - Gerenciamento de Configuração de Software](https://github.com/rxqvx/tech-bin/wiki/2-%E2%80%90-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software-(GPS))
+**CC7532 - TOPICOS AVANÇADOS DE ENGENHARIA DE SOFTWARE**
+- [Entrega 1 - Definição de Projeto](https://github.com/rxqvx/tech-bin/wiki/1-%E2%80%90-Defini%C3%A7%C3%A3o-de-Projeto-(TAES))
+- [Entrega 2 - Gerenciamento de Configuração de Software](https://github.com/rxqvx/tech-bin/wiki/2-%E2%80%90-Gerenciamento-de-Configura%C3%A7%C3%A3o-de-Software-(GPS))
