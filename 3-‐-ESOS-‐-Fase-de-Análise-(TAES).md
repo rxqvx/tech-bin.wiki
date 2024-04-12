@@ -52,7 +52,7 @@
  * Obter informações do usuário.
 
 
-- << Serviço de Confirmação de Coletas >> 
+<< Serviço de Confirmação de Coletas >> 
  * Inserir Confirmação de Coletas.
 
 **Utilitários**
