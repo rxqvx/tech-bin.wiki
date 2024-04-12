@@ -45,7 +45,7 @@
  * Inserir informações do Coletas  (agendamentos, confirmações, histórico).
  * Obter informações do Coletas  (agendamentos, confirmações, histórico).
 
-** Tarefa **
+**Tarefa**
 
 - << Serviço de Agendamento de Coletas >> 
  * Inserir informações do usuário.
@@ -55,7 +55,7 @@
 - << Serviço de Confirmação de Coletas >> 
  * Inserir Confirmação de Coletas.
 
-** Utilitários **
+**Utilitários**
 
 - << Serviço de Pagamento >>
  * Inserir dados de pagamento
