@@ -40,34 +40,35 @@
 
 **Entidade**
 
-<< Usuários >> 
- * Inserir informações do usuário (dados de conta, acesso ao aplicativo).
- * Obter informações do usuário (dados de conta, acesso ao aplicativo).
+<< Usuário >> 
+ * Inserir informações do usuário 
+ * Obter informações do usuário
+ * Realizar acesso ao aplicativo.
 
-<< Coletas >>
- * Inserir informações do Coletas  (agendamentos, confirmações, histórico).
- * Obter informações do Coletas  (agendamentos, confirmações, histórico).
+<< Coleta >>
+ * Inserir informações da Coleta  
+ * Obter informações da Coleta
 
 **Tarefa**
 
-<< Agendamento de Coletas >> 
- * Inserir informações do usuário.
- * Obter informações do usuário.
+<< Agendamento de Coleta >> 
+ * Inserir data selecionada
+ * Inserir tipo do resíduo
+ * Inserir endereço do usuário
 
 
 << Confirmação de Coletas >> 
- * Inserir Confirmação de Coletas.
+ * Inserir status confirmado na coleta
 
 **Utilitários**
 
-<< Pagamento >>
- * Inserir dados de pagamento
- * Inserir método de pagamento selecionado
- * Processar pagamento
+<< Consulta de agendamento >>
+ * Validar se a data está disponível
 
-<< Consulta de Datas >> 
- * Obter informações sobre datas e horários.
- * Listar datas e horários sobre o agendamento.
+<< Histórico >>
+ * Obter histórico de coletas já realizadas.
+
+
 
 ## Análise de Gaps
 
