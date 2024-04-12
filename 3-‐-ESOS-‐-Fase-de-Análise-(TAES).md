@@ -41,7 +41,7 @@
  * Inserir informações do usuário (dados de conta, acesso ao aplicativo).
  * Obter informações do usuário (dados de conta, acesso ao aplicativo).
 
-- << Serviço de Coletas >>
+<< Serviço de Coletas >>
  * Inserir informações do Coletas  (agendamentos, confirmações, histórico).
  * Obter informações do Coletas  (agendamentos, confirmações, histórico).
 
