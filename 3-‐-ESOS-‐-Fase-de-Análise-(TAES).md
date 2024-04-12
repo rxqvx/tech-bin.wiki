@@ -72,12 +72,27 @@
 
 ## Análise de Gaps
 
-### Desenvolvimento
+AGENDAMENTO
+   -Obter opções de data e horarios disponiveis: Buscar datas de agendamento por dia/mes/ano, buscar horários por hora e minuto, operação parcialmente realizada por banco de dados
+   -Obter lista de agendamentos: Operação realizada parcialmente por banco de dados, buscar agendamentos por dia/mes/ano
+   -Obter lista de coleta realizados: Operação realizada parcialmente por banco de dados, buscar coletas realizadas por dia/mes/ano
+   -Inserir agendamento: Operação realizada por banco de dados, adicionar dados de agendamento
+USUARIO
+   -Insere dados para cadastro de conta: Operação realizada por banco de dados, adicionar dados pessoais
+   -Realizar acesso ao aplicativo: Operação realizada parcialmente por banco de dados, validar credenciais
+PAGAMENTO
+   -Validar Pagamento: Operação realizada por uma API integrada com um sistema bancário, validar dados de pagamento
+   -Insere dados do cartão de crédito: Operação realizada por banco de dados, adicionar dados de cartão de crédito
+   -Descontar valor pago do iptu do usuário: Operação realizada por uma API integrada com o governo
+   -Insere dados de pagamento caso a escolha seja pix: Operação realizada por banco de dados, adicionar dados de pagamento
 
-Os serviços de Gestão de Coletas e Confirmação de Coletas podem precisar ser desenvolvidos do zero, considerando especificidades do processo.
-O Serviço de Pagamento talvez necessite de integrações customizadas com bancos ou sistemas de pagamentos existentes.
+RESÍDUO
+    -Obter tipos de resíduos a partir da grafia digitada para o usuário: Operação realizada parcialmente por banco de dados, buscar tipos de residuos 
 
-### Reuso
-
-Serviços de Entidade como gestão de usuários podem muitas vezes ser adaptados a partir de soluções de terceiros que oferecem gestão de identidade e acesso.
-Serviços utilitários, como consulta de datas, podem reutilizar soluções de calendário disponíveis comercialmente.
+CONFIRMAÇÃO
+   -Inserir confirmação do coletor da coleta realizada ou não realizada: Operação realizada por banco de dados, adicionar status da coleta pelo lado do coletor
+   -Inserir confirmação do usuário da coleta realizada ou não realizada:  Operação realizada por banco de dados, adicionar status da coleta pelo lado do usuário
+   -Inserir confirmação da conclusão da coleta: Operação realizada por banco de dados, adicionar status da coleta
+HISTÓRICO
+   -Obter histórico de coletas realizadas:  Operação realizada parcialmente por banco de dados, buscar coletas realizada por dia/mes/ano
+   -Obter histórico de AGENDAMENTOS realizadas: Operação realizada parcialmente por banco de dados, buscar agendamentos realizadas por dia/mes/ano
