@@ -37,7 +37,7 @@
 
 **Entidade**
 
-- << Serviço de Usuários >> 
+<< Serviço de Usuários >> 
  * Inserir informações do usuário (dados de conta, acesso ao aplicativo).
  * Obter informações do usuário (dados de conta, acesso ao aplicativo).
 
@@ -47,7 +47,7 @@
 
 **Tarefa**
 
-- << Serviço de Agendamento de Coletas >> 
+<< Serviço de Agendamento de Coletas >> 
  * Inserir informações do usuário.
  * Obter informações do usuário.
 
@@ -57,12 +57,12 @@
 
 **Utilitários**
 
-- << Serviço de Pagamento >>
+<< Serviço de Pagamento >>
  * Inserir dados de pagamento
  * Inserir método de pagamento selecionado
  * Processar pagamento
 
-- << Serviço de Consulta de Datas >> 
+<< Serviço de Consulta de Datas >> 
  * Obter informações sobre datas e horários.
  * Listar datas e horários sobre o agendamento.
 
