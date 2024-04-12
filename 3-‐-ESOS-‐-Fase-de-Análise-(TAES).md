@@ -8,6 +8,7 @@
 - Inserir confirmação do usuário da coleta realizada ou não realizada
 - Descontar valor pago do iptu do usuário
 - Inserir confirmação da conclusão da coleta
+- Validar Pagamento
 
 ## Operações candidatas a serviços a partir da análise dos fluxos dos casos de uso
 
@@ -22,6 +23,8 @@
 - Obter histórico de coletas realizadas
 - Insere dados do cartão de crédito
 - Insere dados para cadastro de conta
+- Realizar acesso ao aplicativo
+- Obter histórico de agendamentos realizadas
 
 ## Operações candidatas do tobe e fluxos dos casos de uso
 
