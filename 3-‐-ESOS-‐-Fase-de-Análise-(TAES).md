@@ -72,28 +72,30 @@
 
 ## Análise de Gaps
 
-AGENDAMENTO
+**AGENDAMENTO**
 
    - Obter opções de data e horarios disponiveis: Buscar datas de agendamento por dia/mes/ano, buscar horários por hora e minuto, operação parcialmente realizada por banco de dados
    - Obter lista de agendamentos: Operação realizada parcialmente por banco de dados, buscar agendamentos por dia/mes/ano
    - Obter lista de coleta realizados: Operação realizada parcialmente por banco de dados, buscar coletas realizadas por dia/mes/ano
    - Inserir agendamento: Operação realizada por banco de dados, adicionar dados de agendamento
 
-USUARIO
+**USUARIO**
 
    - Insere dados para cadastro de conta: Operação realizada por banco de dados, adicionar dados pessoais
    - Realizar acesso ao aplicativo: Operação realizada parcialmente por banco de dados, validar credenciais
-PAGAMENTO
+
+**PAGAMENTO*
+
    - Validar Pagamento: Operação realizada por uma API integrada com um sistema bancário, validar dados de pagamento
    - Insere dados do cartão de crédito: Operação realizada por banco de dados, adicionar dados de cartão de crédito
    - Descontar valor pago do iptu do usuário: Operação realizada por uma API integrada com o governo
    - Insere dados de pagamento caso a escolha seja pix: Operação realizada por banco de dados, adicionar dados de pagamento
 
-RESÍDUO
+**RESÍDUO**
 
     - Obter tipos de resíduos a partir da grafia digitada para o usuário: Operação realizada parcialmente por banco de dados, buscar tipos de residuos 
 
-CONFIRMAÇÃO
+**CONFIRMAÇÃO**
 
    - Inserir confirmação do coletor da coleta realizada ou não realizada: Operação realizada por banco de dados, adicionar status da coleta pelo lado do coletor
    - Inserir confirmação do usuário da coleta realizada ou não realizada:  Operação realizada por banco de dados, adicionar status da coleta pelo lado do usuário
