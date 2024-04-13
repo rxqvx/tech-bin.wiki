@@ -93,7 +93,7 @@
 
 **RESÍDUO**
 
-    - Obter tipos de resíduos a partir da grafia digitada para o usuário: Operação realizada parcialmente por banco de dados, buscar tipos de residuos 
+    - Obter tipos de resíduos a partir da grafia digitada para o usuário: Operação realizada parcialmente por banco de dados, buscar tipos de residuos
 
 **CONFIRMAÇÃO**
 
