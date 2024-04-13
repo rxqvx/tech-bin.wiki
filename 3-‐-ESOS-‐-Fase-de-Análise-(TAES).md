@@ -40,36 +40,38 @@
 
 **Entidade**
 
-<< Usuário >> 
- * Inserir informações do usuário 
- * Obter informações do usuário
- * Realizar acesso ao aplicativo.
+<< AGENDAMENTO >>
+  - Obter opções de data e horarios disponiveis
+  - Obter lista de agendamentos
+  - Obter lista de agendamentos de coleta realizados
+  - Inserir agendamento
 
-<< Coleta >>
- * Inserir informações da Coleta  
- * Obter informações da Coleta
+<< USUARIO >>
+   - Insere dados para cadastro de conta
+   - Realizar acesso ao aplicativo
+
 
 **Tarefa**
 
-<< Agendamento de Coleta >> 
- * Inserir data selecionada
- * Inserir tipo do resíduo
- * Inserir endereço do usuário
- * Inserir agendamento
+<< PAGAMENTO >>
+   - Validar Pagamento
+   - Insere dados do cartão de crédito
+   - Descontar valor pago do iptu do usuário
+   - Insere dados de pagamento caso a escolha seja pix
 
-
-<< Confirmação de Coletas >> 
- * Inserir status confirmado na coleta
+<< RESÍDUO >>
+   - Obter tipos de resíduos a partir da grafia digitada para o usuário
 
 **Utilitários**
 
-<< Consulta de agendamento >>
- * Validar se a data está disponível
+<< CONFIRMAÇÃO >>
+   - Inserir confirmação do coletor da coleta realizada ou não realizada
+   - Inserir confirmação do usuário da coleta realizada ou não realizada
+   - Inserir confirmação da conclusão da coleta
 
-<< Histórico >>
- * Obter histórico de coletas já realizadas.
-
-
+<< HISTÓRICO >>
+   - Obter histórico de coletas realizadas
+   - Obter histórico de agendamentos realizadas
 
 ## Análise de Gaps
 
