@@ -84,7 +84,7 @@
    - Insere dados para cadastro de conta: Operação realizada por banco de dados, adicionar dados pessoais
    - Realizar acesso ao aplicativo: Operação realizada parcialmente por banco de dados, validar credenciais
 
-**PAGAMENTO*
+**PAGAMENTO**
 
    - Validar Pagamento: Operação realizada por uma API integrada com um sistema bancário, validar dados de pagamento
    - Insere dados do cartão de crédito: Operação realizada por banco de dados, adicionar dados de cartão de crédito
