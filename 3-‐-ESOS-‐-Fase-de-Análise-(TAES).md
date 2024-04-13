@@ -55,6 +55,7 @@
  * Inserir data selecionada
  * Inserir tipo do resíduo
  * Inserir endereço do usuário
+ * Inserir agendamento
 
 
 << Confirmação de Coletas >> 
