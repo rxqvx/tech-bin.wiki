@@ -46,7 +46,7 @@ Fontes:
 - https://www.abdib.org.br/2023/07/06/gestao-de-residuos-pode-ter-investimentos-de-r-21-8-bi/
 
 # **Aceitabilidade - Mercado**
-
+O projeto de engenharia de software visa oferecer uma solução tecnológica inovadora para otimizar a gestão de resíduos, enfrentando os desafios atuais encontrados no Brasil. Por meio de um aplicativo desenvolvido com os mais avançados padrões de engenharia de software, busca-se simplificar o processo de coleta, separação e reciclagem de resíduos, promovendo a sustentabilidade e a eficiência ambiental. A abordagem adotada prioriza a flexibilidade e adaptabilidade do software, permitindo ajustes contínuos com base no feedback dos usuários e nas novas tendências tecnológicas. O compromisso é colaborar com especialistas em engenharia de software e parceiros do setor para garantir que a solução seja amplamente aceita e adotada, contribuindo para uma gestão de resíduos mais inteligente e sustentável.
 
 # **Vulnerabilidade - Riscos**
 
