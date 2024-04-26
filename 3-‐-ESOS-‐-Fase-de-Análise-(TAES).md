@@ -9,6 +9,7 @@
 - Descontar valor pago do iptu do usuário
 - Inserir confirmação da conclusão da coleta
 - Validar Pagamento
+- Notificar sucesso ou falha do pagamento ao usuário
 
 ## Operações candidatas a serviços a partir da análise dos fluxos dos casos de uso
 
@@ -25,6 +26,8 @@
 - Insere dados para cadastro de conta
 - Realizar acesso ao aplicativo
 - Obter histórico de agendamentos realizadas
+- Notificar sucesso ou falha do pagamento ao usuário
+
 
 ## Operações candidatas do tobe e fluxos dos casos de uso
 
@@ -35,12 +38,14 @@
 - Gestão de pagamentos
 - Registro e acesso
 - Histórico de coletas
+- Notificar sucesso ou falha do pagamento ao usuário
+
 
 ## Definição de Serviços Candidatos
 
 **Entidade**
 
-<< AGENDAMENTO >>
+<< SERVIÇO DE AGENDAMENTO >>
   - Obter opções de data e horarios disponiveis
   - Obter lista de agendamentos
   - Obter lista de agendamentos de coleta realizados
@@ -50,28 +55,33 @@
    - Insere dados para cadastro de conta
    - Realizar acesso ao aplicativo
 
+<< CONSULTAR HISTÓRICO >>
+   - Obter histórico de coletas realizadas
+   - Obter histórico de agendamentos realizadas
 
 **Tarefa**
 
-<< PAGAMENTO >>
+<< REALIZAR PAGAMENTO >>
    - Validar Pagamento
    - Insere dados do cartão de crédito
    - Descontar valor pago do iptu do usuário
    - Insere dados de pagamento caso a escolha seja pix
 
-<< RESÍDUO >>
+<< PESQUISAR RESÍDUO >>
    - Obter tipos de resíduos a partir da grafia digitada para o usuário
 
 **Utilitários**
 
-<< CONFIRMAÇÃO >>
+<< SERVIÇO DE COLETA >>
    - Inserir confirmação do coletor da coleta realizada ou não realizada
    - Inserir confirmação do usuário da coleta realizada ou não realizada
    - Inserir confirmação da conclusão da coleta
 
-<< HISTÓRICO >>
-   - Obter histórico de coletas realizadas
-   - Obter histórico de agendamentos realizadas
+<< SERVIÇO DE PAGAMENTO >>
+
+  - Notificar sucesso ou falha do pagamento ao usuário
+
+
 
 ## Análise de Gaps
 
