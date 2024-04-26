@@ -45,30 +45,32 @@
 
 **Entidade**
 
-<< SERVIÇO DE AGENDAMENTO >>
-  - Obter opções de data e horarios disponiveis
+<< SERVIÇO AGENDAMENTO >>
+  - Obter opções de data e horários disponíveis
   - Obter lista de agendamentos
   - Obter lista de agendamentos de coleta realizados
   - Inserir agendamento
 
-<< USUARIO >>
+<< SERVIÇO USUARIO >>
    - Insere dados para cadastro de conta
-   - Realizar acesso ao aplicativo
+
+
+
+
+
+<< RESÍDUO >>
+   - Obter tipos de resíduos a partir da grafia digitada para o usuário
+
+**Tarefa**
 
 << CONSULTAR HISTÓRICO >>
    - Obter histórico de coletas realizadas
    - Obter histórico de agendamentos realizadas
-
-**Tarefa**
-
 << REALIZAR PAGAMENTO >>
    - Validar Pagamento
    - Insere dados do cartão de crédito
    - Descontar valor pago do iptu do usuário
    - Insere dados de pagamento caso a escolha seja pix
-
-<< PESQUISAR RESÍDUO >>
-   - Obter tipos de resíduos a partir da grafia digitada para o usuário
 
 **Utilitários**
 
@@ -87,9 +89,9 @@
 
 **AGENDAMENTO**
 
-   - Obter opções de data e horarios disponiveis: Buscar datas de agendamento por dia/mes/ano, buscar horários por hora e minuto, operação parcialmente realizada por banco de dados
+   - Obter opções de data e horários disponiveis: Buscar datas de agendamento por dia/mes/ano, buscar horários por hora e minuto, operação parcialmente realizada por banco de dados
    - Obter lista de agendamentos: Operação realizada parcialmente por banco de dados, buscar agendamentos por dia/mes/ano
-   - Obter lista de coleta realizados: Operação realizada parcialmente por banco de dados, buscar coletas realizadas por dia/mes/ano
+   - Obter lista de coleta realizados: Operação realizada parcialmente por banco de dados, buscar coletas realizadas por dia/mês/ano
    - Inserir agendamento: Operação realizada por banco de dados, adicionar dados de agendamento
 
 **USUARIO**
