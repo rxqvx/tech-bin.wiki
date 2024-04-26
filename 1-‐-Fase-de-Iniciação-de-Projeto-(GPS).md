@@ -47,7 +47,6 @@ Fontes:
 
 # **Aceitabilidade - Mercado**
 
-é bem aceito no mercado de acordo com tal site pq tamo precisando
 
 # **Vulnerabilidade - Riscos**
 
