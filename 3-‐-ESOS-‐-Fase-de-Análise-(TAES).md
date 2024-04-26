@@ -54,10 +54,6 @@
 << SERVIÇO USUARIO >>
    - Insere dados para cadastro de conta
 
-
-
-
-
 << RESÍDUO >>
    - Obter tipos de resíduos a partir da grafia digitada para o usuário
 
@@ -66,6 +62,7 @@
 << CONSULTAR HISTÓRICO >>
    - Obter histórico de coletas realizadas
    - Obter histórico de agendamentos realizadas
+
 << REALIZAR PAGAMENTO >>
    - Validar Pagamento
    - Insere dados do cartão de crédito
@@ -82,7 +79,6 @@
 << SERVIÇO DE PAGAMENTO >>
 
   - Notificar sucesso ou falha do pagamento ao usuário
-
 
 
 ## Análise de Gaps
