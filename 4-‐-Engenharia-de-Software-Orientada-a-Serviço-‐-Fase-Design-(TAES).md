@@ -1,4 +1,4 @@
-## Especifição dos Esquemas de Mensagens dos serviços
+# Especifição dos Esquemas de Mensagens dos serviços
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -49,9 +49,8 @@ id_residuo int |   |   |   |   |   |   |  
 
 </html>
 
-## Especificação das Políticas e SLA's das Operações dos Serviços
+# Especificação das Políticas e SLA's das Operações dos Serviços
 
-# Serviços e suas Características
 
 ## SERVIÇO CONSULTAR AGENDAMENTO
 - Escalabilidade (Grandes volumes de dados)
