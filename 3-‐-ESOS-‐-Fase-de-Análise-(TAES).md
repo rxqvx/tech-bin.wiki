@@ -29,7 +29,7 @@
 - Notificar sucesso ou falha do pagamento ao usuário
 
 
-## Operações candidatas do tobe e fluxos dos casos de uso
+## Operações candidatas do to be e fluxos dos casos de uso
 
 - Obter tipos de resíduos
 - Obter opções de datas e horários disponíveis
@@ -43,40 +43,55 @@
 
 ## Definição de Serviços Candidatos
 
-**Entidade**
+### **Entidade**
 
-<< SERVIÇO AGENDAMENTO >>
-  - Obter opções de data e horários disponíveis
-  - Obter lista de agendamentos
-  - Obter lista de agendamentos de coleta realizados
-  - Inserir agendamento
 
-<< SERVIÇO USUARIO >>
-   - Cadastro de conta
+#### SERVIÇO AGENDAMENTO
+  - Consultar opções de data e horários disponíveis
+  - Consultar lista de agendamentos
+  - Consultar lista de agendamentos de coleta realizados
+  - Cadastrar agendamento
 
-<< RESÍDUO >>
-   - Obter tipos de resíduos a partir da grafia digitada para o usuário
+#### SERVIÇO USUARIO
+   - Cadastrar usuário
+   - Remover usuário
+   - Editar usuário
+   - Consultar usuário
 
-**Tarefa**
+#### RESÍDUO 
+   - Consultar tipos de resíduos a partir da grafia digitada para o usuário
 
-<< CONSULTAR HISTÓRICO >>
-   - Obter histórico de coletas realizadas
-   - Obter histórico de agendamentos realizadas
+#### DADOS DE PAGAMENTO 
+   - Cadastrar cartão
+   - Remover cartão
+   - Editar cartão
+   - Consultar cartão
 
-<< REALIZAR PAGAMENTO >>
+#### CONSULTAR HISTÓRICO 
+   - Consultar histórico de coletas realizadas
+   - Consultar histórico de agendamentos realizadas
+------------------------------------------------------
+
+### **Tarefa**
+
+
+#### REALIZAR PAGAMENTO 
    - Validar Pagamento
-   - Insere dados do cartão de crédito
-   - Descontar valor pago do iptu do usuário
    - Insere dados de pagamento caso a escolha seja pix
 
-**Utilitários**
+#### REALIZAR AGENDAMENTO 
+   - 
+------------------------------------------------------   
 
-<< SERVIÇO DE COLETA >>
+### **Utilitários**
+
+
+#### SERVIÇO DE COLETA 
    - Inserir confirmação do coletor da coleta realizada ou não realizada
    - Inserir confirmação do usuário da coleta realizada ou não realizada
    - Inserir confirmação da conclusão da coleta
 
-<< SERVIÇO DE PAGAMENTO >>
+#### SERVIÇO DE PAGAMENTO ####
 
   - Notificar sucesso ou falha do pagamento ao usuário
 
