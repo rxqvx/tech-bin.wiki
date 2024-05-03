@@ -51,25 +51,71 @@ id_residuo int |   |   |   |   |   |   |  
 
 ## Especificação das Políticas e SLA's das Operações dos Serviços
 
-<< SERVIÇO CONSULTAR AGENDAMENTO >>        << SERVIÇO DADOS DE PAGAMENTO >>       << SERVIÇO CONSULTAR HISTÓRICO >>        << SERVIÇO TIPO DE RESÍDUO >>
-- Escalabilidade (Grandes volumes de dados)   - Escalabilidade (Grandes volumes de dados)   - Escalabilidade (Grandes volumes de dados)   - Auditabilidade (Gancho para o histórico)
-- Segurança (Criptografia de dados)           - Segurança (Criptografia de dados)           - Segurança (Criptografia de dados)           - Escalabilidade (Grandes volumes de dados)
-- Desempenho (Leitura e escrita rápidas)      - Desempenho (Leitura e escrita rápidas)      - Desempenho (Leitura e escrita rápidas)      - Segurança (Criptografia de dados)
-- Disponibilidade (Tempo operacional)         - Disponibilidade (Tempo operacional)         - Disponibilidade (Tempo operacional)         - Desempenho (Leitura e escrita rápidas)
-- Consistência/Integridade de dados           - Consistência/Integridade de dados           - Consistência/Integridade de dados           - Disponibilidade (Tempo operacional)
-- Conformidade com Regulamentações (LGPD)     - Conformidade com Regulamentações (LGPD)     - Conformidade com Regulamentações (LGPD)     - Consistência/Integridade de dados
+# Serviços e suas Características
 
-<< SERVIÇO REALIZAR AGENDAMENTO >>        << SERVIÇO DE REALIZAR PAGAMENTO >>        << SERVIÇO USUÁRIO >>        << SERVIÇO NOTIFICAÇÃO DE COLETA >>
-- Disponibilidade/Confiabilidade             - Confiabilidade (Serviço 24H)                - Escalabilidade (Grandes volumes de dados)   - Escalabilidade (Grandes volumes de dados)
-- Integridade de dados                       - Segurança (Criptografia de dados)           - Segurança (Criptografia de dados)           - Confiabilidade (Serviço 24H)
-- Auditabilidade                             - Desempenho (Rápido e eficaz)                 - Desempenho (Leitura e escrita rápidas)      - Segurança (Criptografia de dados)
-                                            - Disponibilidade (Tempo operacional)         - Resposta a eventos (Notificação de bancos)
-                                            - Consistência/Integridade de dados
-                                            - Conformidade com Regulamentações (LGPD)
+## SERVIÇO CONSULTAR AGENDAMENTO
+- Escalabilidade (Grandes volumes de dados)
+- Segurança (Criptografia de dados)
+- Desempenho (Leitura e escrita rápidas)
+- Disponibilidade (Tempo operacional)
+- Consistência/Integridade de dados
+- Conformidade com Regulamentações (LGPD)
 
-<< SERVIÇO REALIZAR COLETA >>             << SERVIÇO NOTIFICAÇÃO DE PAGAMENTO >>
-- Usabilidade (Easy go in / UX)            - Escalabilidade (Grandes volumes de dados)
-- Auditabilidade                            - Confiabilidade (Serviço 24H)
-- Disponibilidade/Confiabilidade           - Segurança (Criptografia de dados)
-                                           - Interoperabilidade (Capaz de funcionar com sistemas gerais de bancos)
-                                           - Resposta a eventos (Notificação de bancos)
+## SERVIÇO DADOS DE PAGAMENTO
+- Escalabilidade (Grandes volumes de dados)
+- Segurança (Criptografia de dados)
+- Desempenho (Leitura e escrita rápidas)
+- Disponibilidade (Tempo operacional)
+- Consistência/Integridade de dados
+- Conformidade com Regulamentações (LGPD)
+
+## SERVIÇO CONSULTAR HISTÓRICO
+- Escalabilidade (Grandes volumes de dados)
+- Segurança (Criptografia de dados)
+- Desempenho (Leitura e escrita rápidas)
+- Disponibilidade (Tempo operacional)
+- Consistência/Integridade de dados
+- Conformidade com Regulamentações (LGPD)
+
+## SERVIÇO TIPO DE RESÍDUO
+- Auditabilidade (Gancho para o histórico)
+- Escalabilidade (Grandes volumes de dados)
+- Segurança (Criptografia de dados)
+- Escalabilidade (Grandes volumes de dados)
+- Segurança (Criptografia de dados)
+- Disponibilidade (Tempo operacional)
+- Desempenho (Leitura e escrita rápidas)
+- Consistência/Integridade de dados
+- Conformidade com Regulamentações (LGPD)
+
+## SERVIÇO REALIZAR AGENDAMENTO
+- Disponibilidade/Confiabilidade
+- Integridade de dados
+- Auditabilidade
+- Segurança (Criptografia de dados)
+- Desempenho (Rápido e eficaz)
+- Disponibilidade (Tempo operacional)
+- Consistência/Integridade de dados
+- Conformidade com Regulamentações (LGPD)
+
+## SERVIÇO DE REALIZAR PAGAMENTO
+- Confiabilidade (Serviço 24H)
+- Segurança (Criptografia de dados)
+- Desempenho (Leitura e escrita rápidas)
+- Resposta a eventos (Notificação de bancos)
+- Consistência/Integridade de dados
+
+## SERVIÇO USUÁRIO
+- Escalabilidade (Grandes volumes de dados)
+- Segurança (Criptografia de dados)
+- Desempenho (Leitura e escrita rápidas)
+- Confiabilidade (Serviço 24H)
+- Resposta a eventos (Notificação de bancos)
+
+## SERVIÇO NOTIFICAÇÃO DE COLETA
+- Escalabilidade (Grandes volumes de dados)
+- Segurança (Criptografia de dados)
+- Desempenho (Leitura e escrita rápidas)
+- Confiabilidade (Serviço 24H)
+- Interoperabilidade (Capaz de funcionar com sistemas gerais de bancos)
+- Resposta a eventos (Notificação de bancos)
