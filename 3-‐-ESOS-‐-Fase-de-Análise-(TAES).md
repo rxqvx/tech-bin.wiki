@@ -83,6 +83,7 @@
    - Escolher tipo de resíduo
    - Selecionar data disponível
    - Agendar data
+   - Confirmar coleta
 
 #### REALIZAR COLETA
    - Selecionar coleta "to do"
@@ -91,11 +92,10 @@
 
 ### **Utilitários**
 
-
 #### SERVIÇO DE COLETA 
-   - Inserir confirmação do coletor da coleta realizada ou não realizada
-   - Inserir confirmação do usuário da coleta realizada ou não realizada
-   - Inserir confirmação da conclusão da coleta
+   - Enviar confirmação da coleta realizada ao aplicativo
+   - Enviar confirmação da coleta realizada ao usuário 
+   - Enviar notificação de sucesso da coleta
 
 #### SERVIÇO DE PAGAMENTO ####
 
