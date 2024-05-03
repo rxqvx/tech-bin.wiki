@@ -92,12 +92,12 @@
 
 ### **Utilitários**
 
-#### SERVIÇO DE COLETA 
+#### NOTIFICAÇÃO DE COLETA 
    - Enviar confirmação da coleta realizada ao aplicativo
    - Enviar confirmação da coleta realizada ao usuário 
    - Enviar notificação de sucesso da coleta
 
-#### SERVIÇO DE PAGAMENTO ####
+#### NOTIFICAÇÃO DE PAGAMENTO ####
 
   - Notificar sucesso ou falha do pagamento ao usuário
 
