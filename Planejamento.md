@@ -11,4 +11,5 @@ Link dos wikis:
 **CC7532 - TOPICOS AVANÇADOS DE ENGENHARIA DE SOFTWARE**
 - [Entrega 1 - Definição de Projeto](https://github.com/rxqvx/tech-bin/wiki/1-%E2%80%90-Defini%C3%A7%C3%A3o-de-Projeto-(TAES))
 - [Entrega 2 - Fase de modelagem](https://github.com/rxqvx/tech-bin/wiki/2-%E2%80%90-ESOS-%E2%80%90-Fase-de-Modelagem-(TAES))
-- [3 ‐ ESOS ‐ Fase de Análise](https://github.com/rxqvx/tech-bin/wiki/3-%E2%80%90-ESOS-%E2%80%90-Fase-de-An%C3%A1lise-(TAES))
+- [Entrega 3 ‐ ESOS ‐ Fase de Análise](https://github.com/rxqvx/tech-bin/wiki/3-%E2%80%90-ESOS-%E2%80%90-Fase-de-An%C3%A1lise-(TAES))
+- [Entrega 4 - ESOS - Fase Design](https://github.com/rxqvx/tech-bin/wiki/4-%E2%80%90-Engenharia-de-Software-Orientada-a-Servi%C3%A7o-%E2%80%90-Fase-Design-(TAES))
