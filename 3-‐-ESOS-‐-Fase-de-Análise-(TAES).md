@@ -61,8 +61,7 @@
 
 #### AGENDAMENTO
   - Consultar opções de data e horários disponíveis
-  - Consultar lista de agendamentos
-  - Consultar lista de agendamentos de coleta realizados
+  - Consultar lista de coletas pendentes
   - Cadastrar agendamento
 
 #### USUARIO
