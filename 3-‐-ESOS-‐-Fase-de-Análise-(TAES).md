@@ -14,8 +14,7 @@
 ## Operações candidatas a serviços a partir da análise dos fluxos dos casos de uso
 
 - Consultar opções de data e horários disponíveis
-- Consultar lista de agendamentos
-- Consultar lista de agendamentos de coleta realizados
+- Consultar lista de coletas pendentes
 - Cadastrar agendamento
 - Cadastrar usuário
 - Remover usuário
