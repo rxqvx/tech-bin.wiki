@@ -46,13 +46,13 @@
 ### **Entidade**
 
 
-#### SERVIÇO AGENDAMENTO
+#### AGENDAMENTO
   - Consultar opções de data e horários disponíveis
   - Consultar lista de agendamentos
   - Consultar lista de agendamentos de coleta realizados
   - Cadastrar agendamento
 
-#### SERVIÇO USUARIO
+#### USUARIO
    - Cadastrar usuário
    - Remover usuário
    - Editar usuário
@@ -61,13 +61,13 @@
 #### RESÍDUO 
    - Consultar tipos de resíduos a partir da grafia digitada para o usuário
 
-#### DADOS DE PAGAMENTO 
+#### PAGAMENTO 
    - Cadastrar cartão
    - Remover cartão
    - Editar cartão
    - Consultar cartão
 
-#### CONSULTAR HISTÓRICO 
+#### HISTÓRICO 
    - Consultar histórico de coletas realizadas
    - Consultar histórico de agendamentos realizadas
 ------------------------------------------------------
