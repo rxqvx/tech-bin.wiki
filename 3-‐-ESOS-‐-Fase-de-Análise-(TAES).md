@@ -147,4 +147,4 @@
    - Inserir confirmação da conclusão da coleta: Operação realizada por banco de dados, adicionar status da coleta
 HISTÓRICO
    - Obter histórico de coletas realizadas:  Operação realizada parcialmente por banco de dados, buscar coletas realizada por dia/mes/ano
-   - Obter histórico de AGENDAMENTOS realizadas: Operação realizada parcialmente por banco de dados, buscar agendamentos realizadas por dia/mes/ano
+   - Obter histórico de AGENDAMENTOS realizadas: Operação realizada por banco de dados, buscar agendamentos realizadas por dia/mes/ano
