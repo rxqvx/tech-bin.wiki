@@ -84,6 +84,9 @@
    - Selecionar data disponível
    - Agendar data
 
+#### REALIZAR COLETA
+   - Selecionar coleta "to do"
+   - Confirmar coleta
 ------------------------------------------------------   
 
 ### **Utilitários**
