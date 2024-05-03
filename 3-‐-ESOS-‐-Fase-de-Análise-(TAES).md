@@ -13,19 +13,32 @@
 
 ## Operações candidatas a serviços a partir da análise dos fluxos dos casos de uso
 
-- Obter tipos de resíduo
-- Obter datas e horários disponíveis
+- Consultar opções de data e horários disponíveis
+- Consultar lista de agendamentos
+- Consultar lista de agendamentos de coleta realizados
+- Cadastrar agendamento
+- Cadastrar usuário
+- Remover usuário
+- Editar usuário
+- Consultar usuário
+- Consultar tipos de resíduos a partir da grafia digitada para o usuário
+- Cadastrar cartão
+- Remover cartão
+- Editar cartão
+- Consultar cartão
+- Consultar histórico de coletas realizadas
+- Consultar histórico de agendamentos realizadas
+- Validar Pagamento
 - Insere dados de pagamento caso a escolha seja pix
-- Obter lista de agendamentos
-- Obter lista de agendamentos de coleta realizados
-- Obter acesso ao aplicativo
-- Insere agendamento de coleta selecionada
-- Insere confirmação de coleta realizada
-- Obter histórico de coletas realizadas
-- Insere dados do cartão de crédito
-- Insere dados para cadastro de conta
-- Realizar acesso ao aplicativo
-- Obter histórico de agendamentos realizadas
+- Escolher tipo de resíduo
+- Selecionar data disponível
+- Agendar data
+- Confirmar coleta
+- Selecionar coleta "to do"
+- Confirmar coleta
+- Enviar confirmação da coleta realizada ao aplicativo
+- Enviar confirmação da coleta realizada ao usuário 
+- Enviar notificação de sucesso da coleta
 - Notificar sucesso ou falha do pagamento ao usuário
 
 
