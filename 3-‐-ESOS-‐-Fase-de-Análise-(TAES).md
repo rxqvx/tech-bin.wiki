@@ -80,7 +80,10 @@
    - Insere dados de pagamento caso a escolha seja pix
 
 #### REALIZAR AGENDAMENTO 
-   - 
+   - Escolher tipo de resíduo
+   - Selecionar data disponível
+   - Agendar data
+
 ------------------------------------------------------   
 
 ### **Utilitários**
