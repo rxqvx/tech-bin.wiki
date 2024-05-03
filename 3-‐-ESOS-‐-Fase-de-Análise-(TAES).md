@@ -52,7 +52,7 @@
   - Inserir agendamento
 
 << SERVIÇO USUARIO >>
-   - Insere dados para cadastro de conta
+   - Cadastro de conta
 
 << RESÍDUO >>
    - Obter tipos de resíduos a partir da grafia digitada para o usuário
