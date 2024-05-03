@@ -70,7 +70,7 @@ td
 
 Entidade | Tarefa |   |   | Utilitários |   |  
 -- | -- | -- | -- | -- | -- | --
-<<Mensagem>> | << CONSULTAR HISTÓRICO >> |   |   | << SERVIÇO DE   COLETA >>
+<< Mensagem >> | << CONSULTAR HISTÓRICO >> |   |   | << SERVIÇO DE   COLETA >>
 << SERVIÇO AGENDAMENTO   >> | data_coleta, data_agendamento date |   |   | statuscollector   boolean |  
 dAgendamento date | status string |   |   | statususer boolean |  
 is_agendamento_available   boolean | type int |   |   | id_coleta int |   |  
@@ -78,7 +78,7 @@ is_agendamento_available   boolean | type int |   |   | id_coleta int |   | �
   | endereco_coletor char |   |   |   |   |   |  
   | id_coletor |   |   | << SERVIÇO DE   PAGAMENTO >>
   | id_usuario |   |   | status_message string |  
-<<Mensagem>> |   |   |   |   |   |   |  
+<< Mensagem >> |   |   |   |   |   |   |  
 << SERVIÇO USUARIO   >> | << REALIZAR PAGAMENTO >> |   |   |   |   |   |  
 login string | n_cartao string |   |   |   |   |   |  
 password string | cvc int |   |   |   |   |   |  
