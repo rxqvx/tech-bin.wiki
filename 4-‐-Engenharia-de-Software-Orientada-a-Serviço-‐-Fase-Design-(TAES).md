@@ -91,7 +91,7 @@ Entidade |   | Tarefa |   | Utilitarios |   |   |  
 -- | -- | -- | -- | -- | -- | -- | --
 <<Interface serviço>> |   | <<Interface serviço>> |   | <<Interface serviço>> |   |  
 AGENDAMENTO |   | REALIZAR PAGAMENTO |   | NOTIFICAÇÃO DE COLETA |   |  
-++ Vizualisar datas de agendamento/coleta |   | ++Pagar |   | ++ Notificar coleta |   |   |  
++Vizualisar datas de agendamento/coleta |   | +Pagar |   | +Notificar coleta |   |   |  
 => input: mes: string |   | => input: EscolherCartao: TipoPagamento |   | => input: notificação :   RealizarColeta |  
 <= output: ListadeAgendamentos/Coleta:   Array |   | <= output: notificação:   NOTIFICACAO DE PAGAMENTO |   |   |   |   |  
   |   | ====================== |   |   |   |   |   |  
@@ -112,7 +112,7 @@ RESIDUO |   | => input: data : agendamento |   |   |   |   |   |  
   |   | <<Interface serviço>> |   |   |   |   |   |  
 <<Interface serviço>> |   | REALIZAR COLETA |   |   |   |   |   |  
 TipoPAGAMENTO |   | + Ver Coletas pendentes |   |   |   |   |   |  
-+ Cadastrar dados de pagamento |   | => input: dia: string |   |   |   |   |   |  
++Cadastrar dados de pagamento |   | => input: dia: string |   |   |   |   |   |  
 => input: dadoscartao: string |   | <= output: ColetasPendentes: array |   |   |   |   |   |  
 <=   output: notificação: TipoPagamentoCadastrado |   |   |   |   |   |   |  
   |   |   |   |   |   |   |   |  
