@@ -19,18 +19,18 @@ href="file:///C:/Users/T-Gamer/AppData/Local/Packages/oice_16_974fa576_32c1d314_
 
 Entidade |   | Tarefa |   | Utilitários
 -- | -- | -- | -- | --
-<<Mensagem>> |   | <<Mensagem>> |   | <<Mensagem>>
+<< Mensagem >> |   | << Mensagem >> |   | << Mensagem >>
 AGENDAMENTO |   | REALIZAR PAGAMENTO |   | << NOTIFICAÇÃO DE COLETA >>
 id_agendamento int |   | id_pagamento int |   | id_agendamento int
 datetime_agendamento datetime |   | id_agendamento int |   | estado_agendamento int
 id_coletor int |   | data_cobranca date |   | mensagem_estado_coleta string
 id_usuario int |   |   |   |  
-  |   | <<Mensagem>> |   | <<Mensagem>>
-<<Mensagem>> |   | REALIZAR AGENDAMENTO |   | << NOTIFICAÇÃO DE PAGAMENTO >>
+  |   | << Mensagem >> |   | << Mensagem >>
+<< Mensagem >> |   | REALIZAR AGENDAMENTO |   | << NOTIFICAÇÃO DE PAGAMENTO >>
 USUARIO |   | id_usuario int |   | mensagem_estado_pagamento string
 id_usuario int |   | datetime_agendamento datetime |   | id_pagamento int
 login string |   |   |   |  
-password string |   | <<Mensagem>> |   |  
+password string |   | << Mensagem >> |   |  
 email string |   | REALIZAR COLETA |   |  
 nome string |   | id_agendamento_selecionado id |   |  
 endereco string |   | id_coletor int |   |  
@@ -38,18 +38,18 @@ CEP string |   | estado_agendamento int |   |  
 numero_contato string |   |   |   |  
 tipo_usuario int |   |   |   |  
   |   |   |   |  
-<<Mensagem>> |   |   |   |  
+<< Mensagem >> |   |   |   |  
 RESIDUO |   |   |   |  
 id_residuo int |   |   |   |  
 tipo_residuo string |   |   |   |  
   |   |   |   |  
-<<Mensagem>> |   |   |   |  
+<< Mensagem >> |   |   |   |  
 HISTÓRICO |   |   |   |  
 id_historico int |   |   |   |  
 agendamento_id int |   |   |   |  
 estado_agendamento int |   |   |   |  
   |   |   |   |  
-<<Mensagem>> |   |   |   |  
+<< Mensagem >> |   |   |   |  
 PAGAMENTO |   |   |   |  
 id_pagamento int |   |   |   |  
 numero_cartao string |   |   |   |  
