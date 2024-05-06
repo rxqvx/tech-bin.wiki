@@ -67,6 +67,69 @@ id_usuario int |   |   |   |  
 
 </html>
 
+# Especificar as Interfaces dos Serviços 
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/T-Gamer/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/T-Gamer/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+Entidade |   | Tarefa |   | Utilitarios |   |   |  
+-- | -- | -- | -- | -- | -- | -- | --
+<<Interface serviço>> |   | <<Interface serviço>> |   | <<Interface serviço>> |   |  
+AGENDAMENTO |   | REALIZAR PAGAMENTO |   | NOTIFICAÇÃO DE COLETA |   |  
++ Vizualisar datas de agendamento/coleta |   | +Pagar |   | + Notificar coleta |   |   |  
+=> input: mes: string |   | => input: EscolherCartao: TipoPagamento |   | => input: notificação :   RealizarColeta |  
+<= output: ListadeAgendamentos/Coleta:   Array |   | <= output: notificação:   NOTIFICACAO DE PAGAMENTO |   |   |   |   |  
+  |   | ====================== |   |   |   |   |   |  
+  |   | => input: Dadosusuario: string |   |   |   |   |   |  
+  |   | <= output: QRCODE: RealizarPagamento |   | <<Interface serviço>> |   |  
+<<Interface serviço>> |   |   |   | NOTIFICAÇÃO DE PAGAMENTO |   |  
+USUARIO |   |   |   | + Notificar Pagamento |   |  
++Logar usuario/coletor |   | <<Interface serviço>> |   | `=> input: notificação :   RealizarPagamento
+=> input: credenciais: SERVIÇO USUARIO |   | REALIZAR AGENDAMENTO |   |   |   |   |   |  
++CadastrarUsuario/Coletor |   | + Obter data de agendamento |   |   |   |   |   |  
+=> input: credenciais: DadosUsuario |   | => input: mes: string |   |   |   |   |   |  
+  |   | <= output: residuo: Agendamento |   |   |   |   |   |  
+<<Interface serviço>> |   | + Escolher data desejada |   |   |   |   |   |  
+RESIDUO |   | => input: data : agendamento |   |   |   |   |   |  
++Mostrar Residuos |   |   |   |   |   |   |   |  
+=> input: informações: RESIDUOS |   |   |   |   |   |   |   |  
+<= output: RESIDUOS: RESIDUOS |   |   |   |   |   |   |   |  
+  |   | <<Interface serviço>> |   |   |   |   |   |  
+<<Interface serviço>> |   | REALIZAR COLETA |   |   |   |   |   |  
+TipoPAGAMENTO |   | + Ver Coletas pendentes |   |   |   |   |   |  
++ Cadastrar dados de pagamento |   | => input: dia: string |   |   |   |   |   |  
+=> input: dadoscartao: string |   | <= output: ColetasPendentes: array |   |   |   |   |   |  
+<=   output: notificação: TipoPagamentoCadastrado |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |  
+  |   |   |   |   |   |   |   |  
+<<Interface serviço>> |   |   |   |   |   |   |   |  
+HISTORICO |   |   |   |   |   |   |   |  
++CONSULTAR HISTORICO |   |   |   |   |   |   |   |  
+=> input: informações: HISTORICO |   |   |   |   |   |   |   |  
+<= output: Historico: array |   |   |   |   |   |   |   |  
+
+
+
+</body>
+
+</html>
+
 
 # Especificação das Políticas e SLA's das Operações dos Serviços
 
