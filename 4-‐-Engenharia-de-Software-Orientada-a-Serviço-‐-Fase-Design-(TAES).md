@@ -200,3 +200,7 @@ HISTORICO |   |   |   |   |   |   |   |  
 - Confiabilidade (Serviço 24H)
 - Interoperabilidade (Capaz de funcionar com sistemas gerais de bancos)
 - Resposta a eventos (Notificação de bancos)
+
+# Elaborar os diagramas UML (Classe) dos serviços
+
+![uml](https://github.com/rxqvx/tech-bin/assets/90738204/7eb5001d-e764-4f69-9214-1139b73f5833)
