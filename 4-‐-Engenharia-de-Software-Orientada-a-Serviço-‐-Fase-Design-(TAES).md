@@ -1,5 +1,4 @@
 # Especifição dos Esquemas de Mensagens dos serviços
-
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -9,45 +8,65 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
 <link id=Main-File rel=Main-File
-href="file:///C:/Users/T-Gamer/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+href="file:///C:/Users/T-Gamer/AppData/Local/Packages/oice_16_974fa576_32c1d314_389b/AC/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
-href="file:///C:/Users/T-Gamer/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+href="file:///C:/Users/T-Gamer/AppData/Local/Packages/oice_16_974fa576_32c1d314_389b/AC/Temp/msohtmlclip1/01/clip_filelist.xml">
 
 </head>
 
 <body link="#0563C1" vlink="#954F72">
 
 
-Entidade | Tarefa |   |   | Utilitários |   |  
--- | -- | -- | -- | -- | -- | --
-<< Mensagem >> | << CONSULTAR HISTÓRICO >> |   |   | << SERVIÇO DE   COLETA >>
-<< SERVIÇO AGENDAMENTO   >> | data_coleta, data_agendamento date |   |   | statuscollector   boolean |  
-dAgendamento date | status string |   |   | statususer boolean |  
-is_agendamento_available   boolean | type int |   |   | id_coleta int |   |  
-  | endereco_usuario char |   |   | id_agendamento int |  
-  | endereco_coletor char |   |   |   |   |   |  
-  | id_coletor |   |   | << SERVIÇO DE   PAGAMENTO >>
-  | id_usuario |   |   | status_message string |  
-<< Mensagem >> |   |   |   |   |   |   |  
-<< SERVIÇO USUARIO   >> | << REALIZAR PAGAMENTO >> |   |   |   |   |   |  
-login string | n_cartao string |   |   |   |   |   |  
-password string | cvc int |   |   |   |   |   |  
-e-mail e-mail | valid_date date |   |   |   |   |   |  
-nome string | nome_cartao string |   |   |   |   |   |  
-endereço string | cpf string |   |   |   |   |   |  
-CEP int | codigopix string |   |   |   |   |   |  
-numero_contato string | is_pagamento_valid boolean |   |   |   |   |   |  
-type_user var |   |   |   |   |   |   |  
-  |   |   |   |   |   |   |  
-<< RESÍDUO >> |   |   |   |   |   |   |  
-tipo_residuo string |   |   |   |   |   |   |  
-id_residuo int |   |   |   |   |   |   |  
+Entidade |   | Tarefa |   | Utilitários
+-- | -- | -- | -- | --
+<<Mensagem>> |   | <<Mensagem>> |   | <<Mensagem>>
+AGENDAMENTO |   | REALIZAR PAGAMENTO |   | << NOTIFICAÇÃO DE COLETA >>
+id_agendamento int |   | id_pagamento int |   | id_agendamento int
+datetime_agendamento datetime |   | id_agendamento int |   | estado_agendamento int
+id_coletor int |   | data_cobranca date |   | mensagem_estado_coleta string
+id_usuario int |   |   |   |  
+  |   | <<Mensagem>> |   | <<Mensagem>>
+<<Mensagem>> |   | REALIZAR AGENDAMENTO |   | << NOTIFICAÇÃO DE PAGAMENTO >>
+USUARIO |   | id_usuario int |   | mensagem_estado_pagamento string
+id_usuario int |   | datetime_agendamento datetime |   | id_pagamento int
+login string |   |   |   |  
+password string |   | <<Mensagem>> |   |  
+email string |   | REALIZAR COLETA |   |  
+nome string |   | id_agendamento_selecionado id |   |  
+endereco string |   | id_coletor int |   |  
+CEP string |   | estado_agendamento int |   |  
+numero_contato string |   |   |   |  
+tipo_usuario int |   |   |   |  
+  |   |   |   |  
+<<Mensagem>> |   |   |   |  
+RESIDUO |   |   |   |  
+id_residuo int |   |   |   |  
+tipo_residuo string |   |   |   |  
+  |   |   |   |  
+<<Mensagem>> |   |   |   |  
+HISTÓRICO |   |   |   |  
+id_historico int |   |   |   |  
+agendamento_id int |   |   |   |  
+estado_agendamento int |   |   |   |  
+  |   |   |   |  
+<<Mensagem>> |   |   |   |  
+PAGAMENTO |   |   |   |  
+id_pagamento int |   |   |   |  
+numero_cartao string |   |   |   |  
+cvc string |   |   |   |  
+data_vencimento date |   |   |   |  
+nome_cartao string |   |   |   |  
+cpf string |   |   |   |  
+tipo_cartao int |   |   |   |  
+cartao_valido boolean |   |   |   |  
+id_usuario int |   |   |   |  
 
 
 
 </body>
 
 </html>
+
 
 # Especificação das Políticas e SLA's das Operações dos Serviços
 
