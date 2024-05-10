@@ -72,7 +72,7 @@
 #### RESÍDUO 
    - Consultar tipos de resíduos a partir da grafia digitada para o usuário
 
-#### TipoPAGAMENTO 
+#### PAGAMENTO 
    - Cadastrar cartão
    - Remover cartão
    - Editar cartão
