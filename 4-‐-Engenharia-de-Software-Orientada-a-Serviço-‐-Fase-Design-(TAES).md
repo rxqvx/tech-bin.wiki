@@ -108,7 +108,7 @@ USUARIO |   |   |   | + Notificar Pagamento |   |  
 RESIDUO |   | => input: data : agendamento |   |   |   |   |   |  
 +Mostrar Residuos |   |   |   |   |   |   |   |  
 => input: informações: RESIDUOS |   |   |   |   |   |   |   |  
-<= output: RESIDUOS: RESIDUOS |   |   |   |   |   |   |   |  
+<= output: RESIDUOS: RESIDUOS array |   |   |   |   |   |   |   |  
   |   | <<Interface serviço>> |   |   |   |   |   |  
 <<Interface serviço>> |   | REALIZAR COLETA |   |   |   |   |   |  
 TipoPAGAMENTO |   | + Ver Coletas pendentes |   |   |   |   |   |  
