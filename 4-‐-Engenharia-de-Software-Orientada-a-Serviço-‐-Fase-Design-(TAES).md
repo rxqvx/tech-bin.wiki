@@ -138,8 +138,8 @@ HISTORICO |   |   |   |   |   |   |   |  
 - Escalabilidade (Grandes volumes de dados)
 - Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos
 - Desempenho (Leitura e escrita rápidas trazendos resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
-- Disponibilidade (Tempo operacional)Sevidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
-- Consistência/Integridade de dados (Não duplicar contas para 1 cpf, não ter/permitir alteração de dados por engano ou equivoco)
+- Disponibilidade/confiabilidade ou Tempo operacional para Servidor/Banco de dados 99% do tempo ativo (1% para atualizações manutenções e etc.)
+- Consistência/Integridade de dados (Não duplicar contas para 1 CPF, não ter/permitir alteração de dados por engano ou equivoco)
 - Conformidade com Regulamentações (LGPD)
 
 ## SERVIÇO DADOS DE PAGAMENTO
@@ -147,15 +147,15 @@ HISTORICO |   |   |   |   |   |   |   |  
 - Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
 - Desempenho (Leitura e escrita rápidas trazendos resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
 - Disponibilidade (Tempo operacional)Sevidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
-- Consistência/Integridade de dados (Não duplicar contas para 1 cpf, não ter/permitir alteração de dados por engano ou equivoco)
+- Consistência/Integridade de dados (Não duplicar contas para 1 CPF, não ter/permitir alteração de dados por engano ou equivoco)
 - Conformidade com Regulamentações (LGPD)
 
 ## SERVIÇO CONSULTAR HISTÓRICO
 - Escalabilidade (Grandes volumes de dados)
 - Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
-- Desempenho (Leitura e escrita rápidas trazendos resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
-- Disponibilidade (Tempo operacional)Sevidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
-- Consistência/Integridade de dados (Não duplicar/repetir históricos para cpfs diferentes, não ter/permitir alteração de dados por engano ou equivoco)
+- Desempenho (Leitura e escrita rápidas trazendo resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Disponibilidade/confiabilidade ou Tempo operacional para Servidor/Banco de dados 99% do tempo ativo (1% para atualizações manutenções e etc.)
+- Consistência/Integridade de dados (Não duplicar/repetir históricos para CPFs diferentes, não ter/permitir alteração de dados por engano ou equivoco)
 - Conformidade com Regulamentações (LGPD)
 
 ## SERVIÇO TIPO DE RESÍDUO
@@ -163,13 +163,13 @@ HISTORICO |   |   |   |   |   |   |   |  
 - Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
 - Escalabilidade (Grandes volumes de dados)
 - Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
-- Disponibilidade (Tempo operacional)Sevidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
-- Desempenho (Leitura e escrita rápidas trazendos resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Disponibilidade/confiabilidade ou Tempo operacional para Servidor/Banco de dados 99% do tempo ativo (1% para atualizações manutenções e etc.)
+- Desempenho (Leitura e escrita rápidas trazendo resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
 - Consistência/Integridade de dados (Não retornar resíduos inexistentes ou não aceitar tipos de resíduos diferentes dos informados)
 - Conformidade com Regulamentações (LGPD)
 
 ## SERVIÇO REALIZAR AGENDAMENTO
-- Disponibilidade/confiabilidade (Tempo operacional)Servidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
+- Disponibilidade/confiabilidade ou Tempo operacional para Servidor/Banco de dados 99% do tempo ativo (1% para atualizações manutenções e etc.)
 -Competitividade (Na hora de selecionar um horário deve haver um certo tipo de fila com limite máximo dependendo da tamanho do app)
 - Integridade de dados
 - Registro de Log (Utilização futura)
@@ -179,18 +179,15 @@ HISTORICO |   |   |   |   |   |   |   |  
 - Conformidade com Regulamentações (LGPD)
 
 ## SERVIÇO DE REALIZAR PAGAMENTO
-- Disponibilidade/confiabilidade (Tempo operacional)Servidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
+- Disponibilidade/confiabilidade ou Tempo operacional para Servidor/Banco de dados 99% do tempo ativo (1% para atualizações manutenções e etc.)
 - Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
 - Desempenho (Leitura e escrita rápidas trazendo resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
-- Resposta a eventos (Notificação de bancos em até 5 minutos seriam aceitáveis)
-- Consistência/Integridade de dados
+- Consistência/Integridade de dados (Se os dados não foram corrompidos por fator externo durante os eventos)
 
 ## SERVIÇO DE REALIZAR COLETA
-- Disponibilidade/confiabilidade (Tempo operacional)Servidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
+- Disponibilidade/confiabilidade ou Tempo operacional para Servidor/Banco de dados 99% do tempo ativo (1% para atualizações manutenções e etc.)
 - Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
-- Desempenho (Leitura e escrita rápidas trazendo resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
-- Resposta a eventos (Notificação de bancos em até 5 minutos seriam aceitáveis)
-- Consistência/Integridade de dados
+- Consistência/Integridade de dados (Se os dados não foram corrompidos por fator externo durante os eventos)
 
 ## SERVIÇO USUÁRIO
 - Escalabilidade (Grandes volumes de dados)
