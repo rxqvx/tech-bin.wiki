@@ -185,6 +185,13 @@ HISTORICO |   |   |   |   |   |   |   |  
 - Resposta a eventos (Notificação de bancos em até 5 minutos seriam aceitáveis)
 - Consistência/Integridade de dados
 
+## SERVIÇO DE REALIZAR COLETA
+- Disponibilidade/confiabilidade (Tempo operacional)Servidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
+- Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
+- Desempenho (Leitura e escrita rápidas trazendo resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Resposta a eventos (Notificação de bancos em até 5 minutos seriam aceitáveis)
+- Consistência/Integridade de dados
+
 ## SERVIÇO USUÁRIO
 - Escalabilidade (Grandes volumes de dados)
 - Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
@@ -193,6 +200,14 @@ HISTORICO |   |   |   |   |   |   |   |  
 - Resposta a eventos (Notificação de bancos em até 5 minutos seriam aceitáveis)
 
 ## SERVIÇO NOTIFICAÇÃO DE COLETA
+- Escalabilidade (Grandes volumes de dados)
+- Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
+- Desempenho (Leitura e escrita rápidas trazendo resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Confiabilidade (Serviço 24H que não cai facilmente apenas durante manutenções)
+- Interoperabilidade (Capaz de funcionar com sistemas gerais de bancos)
+- Resposta a eventos (Notificação de bancos em até 5 minutos seriam aceitáveis)
+
+## SERVIÇO NOTIFICAÇÃO DE PAGAMENTO
 - Escalabilidade (Grandes volumes de dados)
 - Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
 - Desempenho (Leitura e escrita rápidas trazendo resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
