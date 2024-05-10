@@ -136,70 +136,69 @@ HISTORICO |   |   |   |   |   |   |   |  
 
 ## SERVIÇO CONSULTAR AGENDAMENTO
 - Escalabilidade (Grandes volumes de dados)
-- Segurança (Criptografia de dados)
-- Desempenho (Leitura e escrita rápidas)
-- Disponibilidade (Tempo operacional)
-- Consistência/Integridade de dados
+- Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos
+- Desempenho (Leitura e escrita rápidas trazendos resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Disponibilidade (Tempo operacional)Sevidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
+- Consistência/Integridade de dados (Não duplicar contas para 1 cpf, não ter/permitir alteração de dados por engano ou equivoco)
 - Conformidade com Regulamentações (LGPD)
 
 ## SERVIÇO DADOS DE PAGAMENTO
 - Escalabilidade (Grandes volumes de dados)
-- Segurança (Criptografia de dados)
-- Desempenho (Leitura e escrita rápidas)
-- Disponibilidade (Tempo operacional)
-- Consistência/Integridade de dados
+- Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
+- Desempenho (Leitura e escrita rápidas trazendos resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Disponibilidade (Tempo operacional)Sevidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
+- Consistência/Integridade de dados (Não duplicar contas para 1 cpf, não ter/permitir alteração de dados por engano ou equivoco)
 - Conformidade com Regulamentações (LGPD)
 
 ## SERVIÇO CONSULTAR HISTÓRICO
 - Escalabilidade (Grandes volumes de dados)
-- Segurança (Criptografia de dados)
-- Desempenho (Leitura e escrita rápidas)
-- Disponibilidade (Tempo operacional)
-- Consistência/Integridade de dados
+- Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
+- Desempenho (Leitura e escrita rápidas trazendos resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Disponibilidade (Tempo operacional)Sevidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
+- Consistência/Integridade de dados (Não duplicar/repetir históricos para cpfs diferentes, não ter/permitir alteração de dados por engano ou equivoco)
 - Conformidade com Regulamentações (LGPD)
 
 ## SERVIÇO TIPO DE RESÍDUO
-- Auditabilidade (Gancho para o histórico)
+- Registros de LOG (Utilização futura no histórico)
+- Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
 - Escalabilidade (Grandes volumes de dados)
-- Segurança (Criptografia de dados)
-- Escalabilidade (Grandes volumes de dados)
-- Segurança (Criptografia de dados)
-- Disponibilidade (Tempo operacional)
-- Desempenho (Leitura e escrita rápidas)
-- Consistência/Integridade de dados
+- Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
+- Disponibilidade (Tempo operacional)Sevidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
+- Desempenho (Leitura e escrita rápidas trazendos resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Consistência/Integridade de dados (Não retornar resíduos inexistentes ou não aceitar tipos de resíduos diferentes dos informados)
 - Conformidade com Regulamentações (LGPD)
 
 ## SERVIÇO REALIZAR AGENDAMENTO
-- Disponibilidade/Confiabilidade
+- Disponibilidade/confiabilidade (Tempo operacional)Servidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
+-Competitividade (Na hora de selecionar um horário deve haver um certo tipo de fila com limite máximo dependendo da tamanho do app)
 - Integridade de dados
-- Auditabilidade
-- Segurança (Criptografia de dados)
-- Desempenho (Rápido e eficaz)
-- Disponibilidade (Tempo operacional)
-- Consistência/Integridade de dados
+- Registro de Log (Utilização futura)
+- Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
+- Desempenho (Leitura e escrita rápidas trazendo resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Consistência
 - Conformidade com Regulamentações (LGPD)
 
 ## SERVIÇO DE REALIZAR PAGAMENTO
-- Confiabilidade (Serviço 24H)
-- Segurança (Criptografia de dados)
-- Desempenho (Leitura e escrita rápidas)
-- Resposta a eventos (Notificação de bancos)
+- Disponibilidade/confiabilidade (Tempo operacional)Servidor/Banco de dados  99% DO tempo ativo(1% para atualizações manutenções e etc.)
+- Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
+- Desempenho (Leitura e escrita rápidas trazendo resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Resposta a eventos (Notificação de bancos em até 5 minutos seriam aceitáveis)
 - Consistência/Integridade de dados
 
 ## SERVIÇO USUÁRIO
 - Escalabilidade (Grandes volumes de dados)
-- Segurança (Criptografia de dados)
-- Desempenho (Leitura e escrita rápidas)
-- Confiabilidade (Serviço 24H)
-- Resposta a eventos (Notificação de bancos)
+- Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
+- Desempenho (Leitura e escrita rápidas trazendo resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Confiabilidade (Serviço 24H que não cai facilmente apenas durante manutenções)
+- Resposta a eventos (Notificação de bancos em até 5 minutos seriam aceitáveis)
 
 ## SERVIÇO NOTIFICAÇÃO DE COLETA
 - Escalabilidade (Grandes volumes de dados)
-- Segurança (Criptografia de dados)
-- Desempenho (Leitura e escrita rápidas)
-- Confiabilidade (Serviço 24H)
+- Segurança (Criptografia de dados) que de alguma forma proteja/dificulte o app/pagina de ataques externos alterações na conta de recebimento.
+- Desempenho (Leitura e escrita rápidas trazendo resultados sempre em "real time" menos de 1/2 segundos seria aceitável)
+- Confiabilidade (Serviço 24H que não cai facilmente apenas durante manutenções)
 - Interoperabilidade (Capaz de funcionar com sistemas gerais de bancos)
-- Resposta a eventos (Notificação de bancos)
+- Resposta a eventos (Notificação de bancos em até 5 minutos seriam aceitáveis)
 
 # Elaborar os diagramas UML (Classe) dos serviços
 
