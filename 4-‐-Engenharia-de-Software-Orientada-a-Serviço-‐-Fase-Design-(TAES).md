@@ -225,8 +225,11 @@ HISTORICO |   |   |   |   |   |   |   |  
 
 ## Agendamento
 
-![image](https://github.com/rxqvx/tech-bin/assets/55627429/0e4dad89-473e-4b59-8380-e982dba6104b)
+![DIAGRAMA UML  AGENDAMENTO drawio](https://github.com/rxqvx/tech-bin/assets/55627429/0fa759d1-2818-4ed1-a134-1553a23105f0)
+
 
 Pagamento
-![image](https://github.com/rxqvx/tech-bin/assets/55627429/34b7a9e7-0afa-4c13-9f83-cd83311e1df0)
+
+![DIAGRAMA UML Pagamento drawio](https://github.com/rxqvx/tech-bin/assets/55627429/f3b5ba34-aafd-4f23-90c3-972c11a114b7)
+
 
