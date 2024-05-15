@@ -215,3 +215,10 @@ HISTORICO |   |   |   |   |   |   |   |  
 # Elaborar os diagramas UML (Classe) dos serviços
 
 ![uml](https://github.com/rxqvx/tech-bin/assets/90738204/7eb5001d-e764-4f69-9214-1139b73f5833)
+
+Realizar agendamento
+![RealizarAgendamento](https://github.com/rxqvx/tech-bin/assets/90738204/8facdc04-ada7-4071-824a-add5ff26b90d)
+
+Residuo
+![TipoResiduo](https://github.com/rxqvx/tech-bin/assets/90738204/16d5974c-94ba-4a93-b2f6-4b8984a04da5)
+
