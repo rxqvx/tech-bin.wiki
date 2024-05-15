@@ -244,3 +244,7 @@ HISTORICO |   |   |   |   |   |   |   |  
 ## Notificação de Pagamento
 
 ![Cópia do DIAGRAMA UML rESIDUO drawio](https://github.com/rxqvx/tech-bin/assets/55627429/ac31c0cc-60bf-4069-9c80-3f343fdba80c)
+
+## Realizar Coleta
+
+![Cópia do Cópia do DIAGRAMA UML rESIDUO drawio](https://github.com/rxqvx/tech-bin/assets/55627429/7d0d95f4-700a-4db4-b8eb-e6b54df54261)
