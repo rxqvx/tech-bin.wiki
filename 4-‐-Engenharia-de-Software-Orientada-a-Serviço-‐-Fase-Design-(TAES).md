@@ -214,7 +214,6 @@ HISTORICO |   |   |   |   |   |   |   |  
 
 # Elaborar os diagramas UML (Classe) dos serviços
 
-![uml](https://github.com/rxqvx/tech-bin/assets/90738204/7eb5001d-e764-4f69-9214-1139b73f5833)
 
 ## Realizar agendamento
 
