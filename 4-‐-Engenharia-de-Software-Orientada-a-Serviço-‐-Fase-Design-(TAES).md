@@ -248,3 +248,9 @@ HISTORICO |   |   |   |   |   |   |   |  
 ## Realizar Coleta
 
 ![Cópia do Cópia do DIAGRAMA UML rESIDUO drawio](https://github.com/rxqvx/tech-bin/assets/55627429/7d0d95f4-700a-4db4-b8eb-e6b54df54261)
+
+## Notificação de Coleta
+
+![DIAGRAMA UML  AGENDAMENTO drawio (1)](https://github.com/rxqvx/tech-bin/assets/55627429/98bf02e8-e9ec-4950-87ec-74036db2bfee)
+
+
