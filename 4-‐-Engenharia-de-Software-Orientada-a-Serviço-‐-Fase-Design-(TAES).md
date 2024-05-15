@@ -223,3 +223,10 @@ HISTORICO |   |   |   |   |   |   |   |  
 
 ![TipoResiduo](https://github.com/rxqvx/tech-bin/assets/90738204/16d5974c-94ba-4a93-b2f6-4b8984a04da5)
 
+## Agendamento
+
+![image](https://github.com/rxqvx/tech-bin/assets/55627429/a555583d-1362-483e-9f85-11dfef66a11b)
+
+Pagamento
+![image](https://github.com/rxqvx/tech-bin/assets/55627429/34b7a9e7-0afa-4c13-9f83-cd83311e1df0)
+
