@@ -237,6 +237,8 @@ HISTORICO |   |   |   |   |   |   |   |  
 ## Histórico
 ![DIAGRAMA UML Histórico drawio](https://github.com/rxqvx/tech-bin/assets/76178999/4ecc7ca2-5047-4c26-905e-d2a53362cddd)
 
+## Realizar Pagamento
+![DIAGRAMA UML rESIDUO drawio](https://github.com/rxqvx/tech-bin/assets/55627429/afb51c36-02d5-49aa-a050-758debfa64cf)
 
 
 
