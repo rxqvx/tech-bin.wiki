@@ -225,7 +225,7 @@ HISTORICO |   |   |   |   |   |   |   |  
 
 ## Agendamento
 
-![image](https://github.com/rxqvx/tech-bin/assets/55627429/a555583d-1362-483e-9f85-11dfef66a11b)
+![image](https://github.com/rxqvx/tech-bin/assets/55627429/0e4dad89-473e-4b59-8380-e982dba6104b)
 
 Pagamento
 ![image](https://github.com/rxqvx/tech-bin/assets/55627429/34b7a9e7-0afa-4c13-9f83-cd83311e1df0)
