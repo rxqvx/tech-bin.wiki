@@ -214,7 +214,6 @@ HISTORICO |   |   |   |   |   |   |   |  
 
 # Elaborar os diagramas UML (Classe) dos serviços
 
-
 ## Realizar agendamento
 
 ![RealizarAgendamento](https://github.com/rxqvx/tech-bin/assets/90738204/8facdc04-ada7-4071-824a-add5ff26b90d)
@@ -231,5 +230,13 @@ HISTORICO |   |   |   |   |   |   |   |  
 ## Pagamento
 
 ![DIAGRAMA UML Pagamento drawio](https://github.com/rxqvx/tech-bin/assets/55627429/f3b5ba34-aafd-4f23-90c3-972c11a114b7)
+
+## Usuário
+![DIAGRAMA UML Usuário drawio](https://github.com/rxqvx/tech-bin/assets/76178999/1c8f8477-34b5-4386-b48d-961c3cb36ff9)
+
+## Histórico
+![DIAGRAMA UML Histórico drawio](https://github.com/rxqvx/tech-bin/assets/76178999/4ecc7ca2-5047-4c26-905e-d2a53362cddd)
+
+
 
 
