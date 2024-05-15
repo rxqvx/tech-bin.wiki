@@ -228,7 +228,7 @@ HISTORICO |   |   |   |   |   |   |   |  
 ![DIAGRAMA UML  AGENDAMENTO drawio](https://github.com/rxqvx/tech-bin/assets/55627429/0fa759d1-2818-4ed1-a134-1553a23105f0)
 
 
-Pagamento
+## Pagamento
 
 ![DIAGRAMA UML Pagamento drawio](https://github.com/rxqvx/tech-bin/assets/55627429/f3b5ba34-aafd-4f23-90c3-972c11a114b7)
 
