@@ -16,7 +16,7 @@ SERVIÇO TAREFA REALIZAR PAGAMENTO
 
 **1.) Tempo médio para a realização de um pagamento:** Enviar uma mensagem para a equipe de suporte caso o tempo da operação ultrapasse 2 segundos em mais de uma ocasião em um intervalo de 5 minutos.
 
-**2.) Verificar integridade dos dados/Evitar dados corrompido durante a operação:** Enviar uma mensagem para a equipe de suporte caso a operação seja cancelada pelo motivo de haver dados corrompidos em mais de uma ocasião em um intervalo de 1 minutos.
+**2.) Dados corrompidos durante a operação:** Enviar uma mensagem para a equipe de suporte caso a operação seja cancelada pelo motivo de haver dados corrompidos em mais de uma ocasião em um intervalo de 1 minutos.
 
 **3.) Downtime (Tempo offline) do serviço ultrapasse mais de 15 minutos, durante alguma manutenção preditiva ou atualização:** Enviar uma mensagem para a equipe de suporte caso o serviço ultrapasse o tempo limite offline.
 
