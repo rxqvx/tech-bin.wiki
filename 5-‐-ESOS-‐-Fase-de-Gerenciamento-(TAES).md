@@ -38,4 +38,12 @@ SERVIÇO TAREFA REALIZAR PAGAMENTO
 
 ## Defina 4 métricas de negócio que ajudem a identificar o sucesso do projeto orientado a serviço.
 
+**1.) Redução de custos a longo prazo associados à disposição inadequada de resíduos:** Pois com a coleta adequada de resíduos a degradação/poluição do solo associada a resíduos vai ser menor, assim como seu impacto na sociedade, demandando menos recurso de entidades governamentais. 
+
+**2.) Criação de empregos relacionados à coleta:** Com o ecossistema que nosso projeto vai criar, quanto mais pessoas que participam dele, se faz necessário um incremento no quadro de coletores, com o aumento da criação de empregos acaba por impulsionar a economia do pais, como um todo.
+
+**3.) Conservação de recursos naturais:** Com a coleta adequada de resíduos, reservas naturais terão uma preservação maior, aliado com as proteções que o governo provem, conservara ainda mais a fauna e flora do pais.
+
+**4.) Destinação correta de resíduos:** Por último uma métrica que define o sucesso do projeto é a destinação ambientalmente adequada de resíduos sólidos, que após os lixos e resíduos coletados serem destinados ao ambiente adequado, ele passa pelo uso de estratégias de reutilização, reciclagem, compostagem, recuperação, aproveitamento energético, entre outras. Estas administradas pelos órgãos públicos de modo a evitar danos ou riscos à saúde e segurança pública e meio ambiente.
+
 
