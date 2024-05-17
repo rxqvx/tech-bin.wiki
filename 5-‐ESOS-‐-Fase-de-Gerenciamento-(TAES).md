@@ -12,3 +12,4 @@ SERVIÇO TAREFA REALIZAR PAGAMENTO
 # Defina 4 métricas de negócio que ajudem a identificar o sucesso do projeto orientado a serviço.
 
 \_Tempo médio para a realização de um pagamento\_: 
+Veja como usar \_sublinhado\_ no texto.
