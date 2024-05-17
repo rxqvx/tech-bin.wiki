@@ -20,7 +20,7 @@ SERVIÇO TAREFA REALIZAR PAGAMENTO
 
 **3.) Downtime (Tempo offline) do serviço ultrapasse mais de 15 minutos, durante alguma manutenção preditiva ou atualização:** Enviar uma mensagem para a equipe de suporte caso o serviço ultrapasse o tempo limite offline.
 
-
+##
 Para cada métrica e levando em considerações os alertas definidos especifique uma possível incidência.
 Para cada incidente especificado determine possíveis ações corretivas.
 Defina 4 métricas de negócio que ajudem a identificar o sucesso do projeto orientado a serviço.
