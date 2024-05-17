@@ -21,6 +21,21 @@ SERVIÇO TAREFA REALIZAR PAGAMENTO
 **3.) Downtime (Tempo offline) do serviço ultrapasse mais de 15 minutos, durante alguma manutenção preditiva ou atualização:** Enviar uma mensagem para a equipe de suporte caso o serviço ultrapasse o tempo limite offline.
 
 ## Para cada métrica e levando em considerações os alertas definidos especifique uma possível incidência.
+
+**1.) Tempo médio para a realização de um pagamento:** Um congestionamento na demora de processamento tornar outros serviços que o utilizam indisponíveis.
+
+**2.) Dados corrompidos durante a operação:** O corrompimento do dados pode gerar inconsistências nas operações de pagamento, e até sanções legais de acordo com a lei geral de proteção de dados (LGPD)
+
+**3.) Downtime (Tempo offline) do serviço ultrapasse mais de 15 minutos, durante alguma manutenção preditiva ou atualização:** durante o downtime todos os serviços que utilizam do pagamento se tornam indisponíveis.
+
 ##  Para cada incidente especificado determine possíveis ações corretivas.
+
+**1.) Tempo médio para a realização de um pagamento:** Derrubar o serviço e verificar o motivo da lentidão nos serviços, verificar os processamentos feitos e perceber semelhanças nas lentidões, e fazer os ajustes necessários na implementação.
+
+**2.) Dados corrompidos durante a operação:** Derrubar o serviço e verificar os atores externos que interagiram com os dados que foram corrompidos, e se possível realizar alterações na implementação e evitar interagir com um ator que pode ser o causador do problema ou realizar medidas protetivas para a infraestrutura (DDOS).
+
+**3.) Downtime (Tempo offline) do serviço ultrapasse mais de 15 minutos, durante alguma manutenção preditiva ou atualização:** Verificar o andamento da manutenção, se o problema é maior do que o esperado, ou até se uma atualização está causando erros no serviço, e por isso a mesma não progrediu.
+
 ## Defina 4 métricas de negócio que ajudem a identificar o sucesso do projeto orientado a serviço.
+
 
